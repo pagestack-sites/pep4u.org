@@ -1,0 +1,67 @@
+{
+  "title": "Board",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s135",
+      "type": "page-header",
+      "settings": {
+        "title": "Board of Directors",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s138",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b136",
+          "type": "paragraph",
+          "settings": {
+            "text": "<table> <tr> <td><strong>Jerry Miller</strong> </td> <td>President</td> </tr> <tr> <td><strong>Kerry Keen</strong></td> <td>Vice President<br>Donor Relations and Grant Writer</td> </tr> <tr> <td><strong>Tricia Brown</strong></td> <td>Recording Secretary </td> </tr> <tr> <td><strong>Roberta Franke</strong></td> <td>Treasurer </td> </tr> <tr> <td><strong>Kerry Collins</strong></td> <td>Legal Advisor<br>Member at Large</td> </tr> <tr> <td><strong>Ronak Vora</strong></td> <td>Medical Advisor<br>Member at Large</td> </tr> <tr> <td><strong>Gabi Frei</strong></td> <td>Member at Large</td> </tr> <tr> <td><strong>Gina Stassi</strong> </td> <td> Strategic Planning </td> </tr> </table>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b137",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Questions or Comments?</p> <a href=\"mailto:info@pep4u.org\">info@pep4u.org</a>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b139",
+          "type": "heading",
+          "settings": {
+            "text": "Steering Committee",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b141",
+          "type": "paragraph",
+          "settings": {
+            "text": "<table> <tbody> <tr> <td><strong>Gabi Frei</strong></td> <td>Chair</td> <td> </td> </tr> <tr> <td><strong>Barbara Gomez</strong></td> <td> </td> </tr> <tr> <td><strong>Kaitlin Blam</strong></td> <td> </td> </tr> <tr> <td><strong>Hari Dudani</strong></td> <td> </td> </tr> <tr> <td><strong>Kerry Keen</strong></td> <td> </td> </tr> <tr> <td><strong>Matt Bustillos</strong></td> <td> </td> </tr> <tr> <td><strong>Tricia Brown</strong></td> <td> </td> </tr> <tr> <td><strong>Bob Pelky</strong></td> <td> </td> </tr> </tbody> </table>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

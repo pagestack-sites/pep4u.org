@@ -1,0 +1,43 @@
+{
+  "title": "Recorded Tai Chi Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s178",
+      "type": "page-header",
+      "settings": {
+        "title": "Recorded Tai Chi Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s180",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b179",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>TAI CHI FOR PARKINSON'S</h2> <p>This class provides physical, mental and emotional training to help people living with Parkinson's live the best life possible.</p> <p><a href=\"/exercise/recorded-classes/\">Back to recorded video overview</a></p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Jessica",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s82",
+      "type": "profile",
+      "settings": {
+        "title": "JESSICA PHUNG, PT, DPT",
+        "eyebrow": "",
+        "text": " <p>Jessica Phung, PT, DPT obtained her Doctor of Physical Therapy from University of St. Augustine for Health Sciences. Her clinical experience has been in various settings including inpatient and outpatient with focus on orthopedics and vestibular and delivering in-home physical therapy to adult geriatric and neurologic populations. </p> <p>She engages with non-profits regionally and internationally to improve healthcare access and provide physical therapy services to underserved populations, while promoting movement and healthy lifestyles in populations with chronic diseases and limited community access. </p> <p>She is committed to mentoring and developing future professionals in physical therapy and is currently an Instructor at the University of St. Augustine, in San Marcos. She is an active member of the California Chapter of the American Physical Therapy Association (APTA).</p> <p>In her free time, she enjoys spending time at the beach, hiking, running, and crocheting. </p> <br><br><br><br><br><br><br><br><br><br>",
+        "image": {
+          "src": "/wp-content/uploads/2024/05/JessicaPhung-1024x1024.jpg",
+          "alt": "JESSICA PHUNG, PT, DPT"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

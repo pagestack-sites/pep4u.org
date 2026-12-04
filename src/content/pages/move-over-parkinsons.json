@@ -1,0 +1,51 @@
+{
+  "title": "Move Over Parkinson’s",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s53",
+      "type": "page-header",
+      "settings": {
+        "title": "Move Over Parkinson's",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s57",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b55",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><strong>Live classes Fridays, 2:00 - 3:00 p.m.</strong><br>(Start Date: January 9, 2026)</p> <p><strong>Location: </strong></p> <p>Always in Motion<br> 6930 Warner Ave<br> Huntington Beach, CA 92647</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p> <hr/>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b56",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>A fun, energetic exercise class designed to help individuals with Parkinson’s improve mobility, strength, and confidence in daily life. This class blends large-amplitude movements, postural training, balance work, coordination drills, strengthening, cardiovascular exercises and stretching to support functional mobility and overall well-being.</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

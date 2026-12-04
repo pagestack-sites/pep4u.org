@@ -1,0 +1,123 @@
+{
+  "title": "Donate",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s239",
+      "type": "page-header",
+      "settings": {
+        "title": "Donate (Ralphs)",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s243",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b240",
+          "type": "heading",
+          "settings": {
+            "text": "Ralphs Community Contribution Program",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b241",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Shop at Ralphs, Make Money for PEP4U</p> <p>If you already have a Ralphs card you just need to link the card to PEP4U. If you don't yet have one you can create an account. (<a href=\"https://www.ralphs.com/i/community/community-contribution-program\">learn more)</a></p> <p>Once you have an account sign in.</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b242",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/01/Ralphs-sign-in.png",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b244",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>You should see a screen like this:</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b245",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/01/Ralphs-Community-Contributions2.png",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b247",
+          "type": "paragraph",
+          "settings": {
+            "text": "<strong>Type \"parkinsons\" into the box and press Enter</strong> (or click the magnifying glass). In the search results you should see PEP4U as an option. Click the Enroll button.",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b248",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/01/Ralphs-find-org.png",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b250",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/01/Ralphs-Community-Contributions-Organization-Name.png",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b252",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Need more info on how to sign up?</p> <p><a href=\"https://www.ralphs.com/i/community/community-contribution-program\">Get detailed instructions</a></p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

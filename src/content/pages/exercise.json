@@ -1,0 +1,59 @@
+{
+  "title": "Exercise1",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s507",
+      "type": "page-header",
+      "settings": {
+        "title": "Parkinson's-Specific Focus Exercise",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s511",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b508",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>PEP4U classes focus on the specific needs of people with Parkinson's disease. Class focus varies and can include activities that address all aspects of movement—coordination, strength, speed (bradykinesia), range of motion, balance, thinking &amp; memory, breathing &amp; voice, mobility (walking and functional mobility), posture, neural timing and priming, lots of fun and comradery. </p> <p>All instructors have special training, license or certification in one or more specific area of exercise and have a passion and skill for working with the Parkinson's population. </p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b509",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Our programs are FREE to all people with PD.</p> <p>PEP4U offers many types of exercise classes. <a href=\"/exercise/classes/classes/\"> See the full list.</a></p> <p>Classes are led by professional therapists and trained fitness instructors, and are appropriate for all ability levels. </p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b510",
+          "type": "quote",
+          "settings": {
+            "text": "“My husband has PD [Parkinson's Disease] and we live too far to come in person, so are thrilled that you offer online classes.”",
+            "cite": "-Lucy L."
+          }
+        }
+      ]
+    }
+  ]
+}

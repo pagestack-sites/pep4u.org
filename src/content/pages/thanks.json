@@ -1,0 +1,44 @@
+{
+  "title": "Thank you",
+  "description": "Your message has been sent.",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "thanks-head",
+      "type": "page-header",
+      "settings": {
+        "title": "Thank you",
+        "eyebrow": "Message sent",
+        "intro": "<p>Thank you for your message. We will be in touch. If it is urgent, call us on 949-264-3341.</p>",
+        "align": "left",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "thanks-more",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "thanks-b",
+          "type": "button",
+          "settings": {
+            "label": "Back to the home page",
+            "href": "/",
+            "style": "outline"
+          }
+        }
+      ]
+    }
+  ]
+}

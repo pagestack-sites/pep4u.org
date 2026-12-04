@@ -1,0 +1,63 @@
+{
+  "title": "Volunteer Opportunities",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s234",
+      "type": "page-header",
+      "settings": {
+        "title": "Volunteer Opportunities",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s238",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b235",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p> Have you been touched by Parkinson’s disease in some manner? Do you have a heart for service? PEP4U is a volunteer-run organization, and we need you!</p> <p> Please join us in the quest for all people touched by Parkinson’s disease to have access to quality exercise, education and support. </p> <p> Many volunteer opportunities exist. Here are a few of our most urgent needs: </p> <p><strong>Marketing Coordinator</strong><br> Oversee PEP4U marketing including coordinating graphic design and ordering of marketing and promotional items to promote PEP4U at various events and outreach efforts. Time commitment is minimal, approximately a few hours per month.</p> <p><strong>Exercise Class Assistants</strong><br> <strong>Role:</strong> Assist exercise class instructors with set up and breakdown of classes. Assist class participants to optimize participation. </p> <p><strong>Community Outreach Coordinator</strong><br> <strong>Role:</strong> Create and maintain volunteer and community partner networks. </p> <p> All volunteers need to complete a volunteer waiver <a href=\"/exercise/class-participation-requirements/\">which can be found here.</a> </p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b236",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/03/7R37651.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b237",
+          "type": "paragraph",
+          "settings": {
+            "text": "<strong>Join Us!</strong>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "title": "Our Sponsors",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s309",
+      "type": "page-header",
+      "settings": {
+        "title": "Our Sponsors",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s271",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b270",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>THANK YOU TO ALL OF OUR COMMUNITY AND INDIVIDUAL SPONSORS!</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s311",
+      "type": "cards",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "columns": "3",
+        "style": "image",
+        "background": "default",
+        "padding": "normal",
+        "anchor": "logos"
+      },
+      "blocks": [
+        {
+          "id": "k310",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>PEP4U is the proud and grateful recipient of a generous Samueli Foundation \"Breakaway Fund\" grant that will support our marketing efforts as we expand our reach into communities across Orange County and beyond.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2025/10/SamueliFoundation-1.jpg",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k312",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>The Angels Baseball Foundation is supporting PEP4U with a generous grant of $15,000 that will allow us to keep our program going strong!</p>",
+            "image": {
+              "src": "/wp-content/uploads/2024/12/AngelsBFLogo-250x300.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k313",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>YMCA Laguna Niguel generously granted us space for all of our Y classes for the entire year saving over $15,000.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/y-oc-logo.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k314",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>PEP4U is supported in part by a community grant from the Parkinson's Foundation. This grant enables us to continue the expansion of our program into the future.</p> <p>We thank them for their support and dedication to fighting PD.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/ParkinsonsFoundation.jpg",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k315",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>The City of Los Alamitos is generously sponsoring our new Boxing for PD class at their Community Center by granting us space and covering instructor fees! We are so grateful to this community partner.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2025/10/Los-Alamitos-copy-300x242.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k316",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>88.5 FM Jazz<br> Mission Viejo, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/885_Jazz_Logo_edited.jpg",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k317",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>AIM Mail Centers generously donates all of our printing and does some of our graphic design work which enhances our marketing efforts</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/AIM-Logo.jpg",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k318",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Crestavilla<br> Laguna Niguel, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/crestavilla-logo-300x157.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k319",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Ideal Printing Company<br> La Puente, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/IdealPrinting.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k320",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>MCA Realty<br> Irvine, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/MCA-Realty-black-bg.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k321",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Nissan of Tustin<br> Tustin, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/Nissan.jpg",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k322",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Nolet Spirits<br> Aliso Viejo, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/Nolet-Spirits.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k323",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Steadfast Companies<br> Irvine, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/brand-mark-brand-text.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k324",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Stratos Wealth Partners<br> Irvine, CA</p>",
+            "image": {
+              "src": "/wp-content/uploads/2023/03/stratos-logo.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k325",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>City of Irvine provides PEP4U with space to run two of our weekly classes at the Lakeview and Rancho Senior Centers.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2024/04/Irvine.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k326",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>The City of Santa Ana has generously granted PEP4U space to offer our Move Mas Fuerte with Parkinson's class.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2024/09/City-of-Santa-Ana.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k327",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>The space at the San Clemente Dorothy Visser and Laguna Woods Florence Sylvester Senior Centers are generously provided by Age Well Senior Services.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2024/04/AgeWell.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k328",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p><br>We are able to offer our Be Heard! Speech class at the donated space provided by the City of Laguna Hills.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2024/04/Laguna-Hills.jpg",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k329",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>City of Laguna Niguel provided a generous community grant of $4,500 to help fund the annual expenses of one of our classes.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2024/04/Laguna-Niguel.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k330",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Dr. Kerry Pickering, PT, DPT, NCS is the founder and CEO of Connect Physical Therapy and Wellness, a company that offers physical therapy and wellness services to people with neurologic conditions. She is the instructor for the 'Move Over Parkinson's' class, and offers her services to PEP4U pro bono.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2025/12/Connect-Physical-Therapy-and-Wellness-logo-H4-1024x1024.jpg",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k331",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>This fitness and wellness center in Huntington Beach provides PEP4U with space to run our new weekly 'Mover Over Parkinson's!' class</p>",
+            "image": {
+              "src": "/wp-content/uploads/2025/11/Always-in-Motion-logo_black-1024x384.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k332",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Pickleball Haven is Orange County's premier pickleball club, located in Lake Forest. The facility has 14 state-of-the-art indoor pickleball courts unaffected by weather. We are very grateful that they are generously offering us free space to hold our Pickleball workshops.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/03/7-copy-3.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k333",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>Selkirk Sport is the leading manufacturer of pickleball equipment. Their mission is to redefine the way the world views pickleball. We are very fortunate that they are supporting our pickleball class with a generous donation of brand-new paddles and balls - thank you Selkirk!</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/03/Selkirk-Generic-Logos-Programs-300x134.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k334",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Silver Sponsor] <br>Bridging the Gap is a mobile healthcare company serving various locations across Southern California, focusing on helping clients overcome pain, injuries, chronic ailments, and new diagnoses.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/09/Sponsor_BridgingTheGap.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k335",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Silver Sponsor] <br>Pan American Properties specializes in investment in and management of multifamily residential, commercial, and mixed-use properties. With 150 employees made up of corporate staff, resident-managers, and maintenance technicians, we’re a mid-size, comprehensive firm.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/Sponsor_PAN-AMERICAN-PROPERTIES.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k336",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Silver Sponsor] <br>No matter your background or faith, you are welcome. Nestled in the heart of South Orange County, Heritage Pointe is a senior living community where all are invited to enjoy new experiences, share traditions, and build cherished relationships. Come experience what makes Heritage Pointe one of a kind.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/Sponsor_Heritage-Pointe-MV-logo.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k337",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Silver Sponsor] <br>Courtlandt is a Newport Beach-based financial services firm founded in 1995, with over three decades of experience helping investors navigate complex real estate and alternative investment strategies. The firm specializes in 1031 exchange planning and Delaware Statutory Trust (DST) investment placement, providing real estate investors with access to institutional-grade real estate investment solutions.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/Courtlandt-logo.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k338",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Silver Sponsor] <br>Parkinson’s Orange County (POC) is a local nonprofit dedicated to helping people with Parkinson’s and their families feel informed, supported, and connected. Through support groups, educational programs, expert-led conversations, and community events, POC offers practical resources and a welcoming place to turn at every stage of the journey. We’re proud to support PEP4U and the important work they do for our community.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/POC-Vertical-Logo_New.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k339",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Bronze Sponsor]<br>A popular fast-food spot known for its classic chicken meals and family-friendly environment.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/09/Sponsor_Chick-Fil-A-Ladera-Ranch-LN.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k340",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Bronze Sponsor]<br>Heather Hill Realtor: Named as one of the most successful in the local market with multi-million dollars in sales volumes yearly, Heather Hill is the choice for achieving the highest price in the market.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/09/Sponsor_Heather-Hill-Realty-horz-logo.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k341",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Bronze Sponsor]<br>Arne DeWitt Group at RE/MAX Select One has helped South Orange County families buy and sell homes for over 36 years, bringing deep local knowledge from San Clemente to Irvine and a track record of more than 1,500 transactions. Arne will offer the kind of personal, experienced guidance that makes all the difference.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/09/Arne-deWitt-Group-at-REMAX.jpg",
+              "alt": "Arne deWitt Group at REMAX"
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k342",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Bronze Sponsor]<br>Spa Del Rio is a family operated boutique spa in the heart of Laguna Beach, and we are honored to support PEP4U as a Bronze Sponsor of their upcoming gala. PEP4U’s work creating community and movement based support for those living with Parkinson’s deeply resonates with what we believe wellness should be: caring for the whole person with dignity.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/Sponsor_Spa-Del-Rio.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k343",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Bronze Sponsor]<br>Dr. Craig Mortensen Premier IFM is a functional medicine practice dedicated to helping patients uncover the root causes of chronic health concerns through advanced laboratory testing and personalized, evidence-informed care. Our goal is to give patients a clear, individualized path toward better health, improved performance, and long-term wellness.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/Sponsor_Dr.-Craig-Mortensen-Premium-IFC.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k344",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Bronze Sponsor]<br>Vitalogy Peptide Lounge is a health and wellness peptide company breaking barriers in Amino Acid therapies by creating a non-drug protocol that has helps numerous Parkinson's clients with relief of anxiety, shaking, fatigue and other symptoms</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/Vitalogy-Peptide-Lounge.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        },
+        {
+          "id": "k345",
+          "type": "card",
+          "settings": {
+            "title": "",
+            "text": "<p>[Gala '26 Bronze Sponsor]<br>Lumineux is an oral care brand founded by dentist Dr. Maddahi, built on a simple belief: a brighter smile shouldn't come at the cost of your health. Its peroxide-free whitening strips, toothpaste and mouthwash are made with gentle ingredients, so people can whiten their teeth with confidence.</p>",
+            "image": {
+              "src": "/wp-content/uploads/2026/10/Lumineux-logo-e1791399291496.png",
+              "alt": ""
+            },
+            "href": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "s308",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b307",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h3>Platinum</h3> <p>Kathy Beauchamp</p> <p>The Pellini Family Foundation</p> <h3>Gold</h3> <p>Kenneth Martinez, MD<br>Steve Pal &amp; Jennifer Lawton-Pal</p> <h3>Silver</h3> <p>Heritage Pointe, Mission Viejo<br>Michelle Massing and Robert Ruzzi</p> <h3>Bronze</h3> <p>Anonymous<br>BJ Peterson<br>Debbie and Bill Gonzales<br>Dennis and Marcia Forsyth <br>Diane and Ernest Seidel<br>Gary Massing<br>in Memory of Hassan Razaghi<br>Jerry Miller<br>John and Kate Topalian<br>Marjorie and Craig Turner<br>Mike and Alice Wong<br>Mike and Valerie Humphries<br>Rick and Roberta Franke<br>Robert Welch<br>Yu-Chien Kuo, MD<br>The Miller Family<br>Lisa and Dustin Callif<br>Mr. and Mrs. William Truax<br>Gabi Frei <br>Nuggets and Carats<br>Black++ Productions<br>Kathy and Richard Southey<br>Kent and Stefanie Lee<br>Lawrence Brugger<br>Bruce and Wendy Gary</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Tremble Clefs",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s59",
+      "type": "page-header",
+      "settings": {
+        "title": "Tremble Clefs",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s60",
+      "type": "image-text",
+      "settings": {
+        "title": "Tremble Clefs Class Schedule",
+        "eyebrow": "",
+        "text": "<h2>With Karen Skipper, MT-BC</h2> <p><strong>Live classes Mondays, 10:00-11:00 a.m.(in-person and live-streamed)<br><strong>Wednesdays 3:30-4:30</strong> (Zoom-only class) with a virtual happy hour following at 4:30</strong></p> <p><strong>In person: </strong></p> <p> Florence Sylvester Senior Center<br> 23721 Moulton Pkwy, CA 92653​</p> <p><strong>Online:</strong><br> <a href=\"...\">Click to stream live on Zoom</a> </p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2025/07/Tremble-Clefs-Kazoo-players2.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

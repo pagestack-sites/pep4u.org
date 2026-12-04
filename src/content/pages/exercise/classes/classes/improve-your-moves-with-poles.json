@@ -1,0 +1,41 @@
+{
+  "title": "Walking for Fitness",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s456",
+      "type": "page-header",
+      "settings": {
+        "title": "Walking for Fitness",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s457",
+      "type": "image-text",
+      "settings": {
+        "title": "Walking for Fitness Class Schedule",
+        "eyebrow": "",
+        "text": "<p><strong>Live classes Tuesdays, late afternoons<br>(class times adjust according to the season)</strong></p> <p><strong>In person: </strong></p> <p>Oso Viejo Community Park<br>24932 Veterans Way<br>Mission Viejo, CA 92692</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p><p>Outdoor exercise &amp; walking class using walking poles which will help you improve your posture, balance and endurance while getting a full-body workout!</p> <p>We have a limited supply of Urban Poling Activator poles to try out during class, or bring your own Nordic walking poles.</p> <p>Participation at instructor's discretion only.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/07/IMG_6866_edited.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "tall",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

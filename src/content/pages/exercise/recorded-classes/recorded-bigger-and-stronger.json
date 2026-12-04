@@ -1,0 +1,111 @@
+{
+  "title": "Recorded Bigger & Stronger Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s189",
+      "type": "page-header",
+      "settings": {
+        "title": "Recorded Bigger &amp; Stronger Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s197",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b190",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>Bigger &amp; Stronger</h2>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b191",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>A PD specific training program designed to maintain or restore skills that help improve everyday movements.</p> <p><a href=\"/exercise/recorded-classes/\">Back to recorded video overview</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b192",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/Untitled-1-1.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b193",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/Untitled-2.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b194",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Untitled-3.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b195",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/03/Graphic_3_4_2024-8_07_23-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b196",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/03/Graphic_3_4_2024-8_19_36-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}

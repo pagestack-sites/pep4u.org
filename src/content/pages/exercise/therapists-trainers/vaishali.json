@@ -1,0 +1,27 @@
+{
+  "title": "Vaishali",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s444",
+      "type": "profile",
+      "settings": {
+        "title": "VAISHALI GURSAHANI - Bio",
+        "eyebrow": "Speech & Language Pathologist, MS CCC-SLP",
+        "text": " <p>Vaishali graduated with a master’s degree in Communication Disorders from Idaho State University in 2021. She works with high schoolers who have a variety of disabilities. She strongly believes that being able to communicate effectively greatly improves quality of life and she is passionate about helping people achieve that. She is a certified provider of the SPEAK OUT! Therapy Program, developed by Parkinson Voice Project, which helps people with Parkinson’s and related disorders REGAIN and RETAIN their speech and swallowing. </p>",
+        "image": {
+          "src": "/wp-content/uploads/2026/02/Vaishali-head-shot.jpeg",
+          "alt": "VAISHALI GURSAHANI - Bio"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

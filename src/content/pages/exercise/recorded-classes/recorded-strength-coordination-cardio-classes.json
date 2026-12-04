@@ -1,0 +1,103 @@
+{
+  "title": "Recorded Strength, Coordination & Cardio Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s198",
+      "type": "page-header",
+      "settings": {
+        "title": "Recorded Strength, Coordination &amp; Cardio Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s205",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b199",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Light-weight resistance equipment is used to strengthen and build endurance.</p> <p><a href=\"/exercise/recorded-classes/\">Back to recorded video overview</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b200",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/11-5-20.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b201",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/4-15-21-2.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b202",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_9_2024-9_31_45-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b203",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_9_2024-9_38_12-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b204",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_10_2024-9_57_53-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}

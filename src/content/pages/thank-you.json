@@ -1,0 +1,43 @@
+{
+  "title": "Thank You",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s85",
+      "type": "page-header",
+      "settings": {
+        "title": "Contact Us",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s87",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b86",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Thank You Supporting the 2024 Pep4U Gala. Please check your email inbox for confirmation details. Thank you!</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

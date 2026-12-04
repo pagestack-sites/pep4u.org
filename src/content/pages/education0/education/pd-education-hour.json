@@ -1,0 +1,589 @@
+{
+  "title": "PD Education Hour",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s391",
+      "type": "page-header",
+      "settings": {
+        "title": "PD Education Hour",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s398",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b392",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Thank you to all who joined us for any of our PD Education Hours, with live viewings and discussions on select topics pertaining to PD. If you missed any of them, or would like to see a presentation again, you can watch them at the links below. We have also posted some handouts and articles for your reading pleasure.</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b393",
+          "type": "quote",
+          "settings": {
+            "text": "“Parkinson’s can be a complicated disease but I get good information from PEP4U.”",
+            "cite": "David S."
+          }
+        },
+        {
+          "id": "b394",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h4>Join an upcoming Live PD Education Hour</h4>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b395",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>PEP4U Gym is inviting you to a scheduled Zoom meeting.</p> <p>Join us on Zoom to learn more.</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b396",
+          "type": "button",
+          "settings": {
+            "label": "Join Us Live!",
+            "href": "https://us02web.zoom.us/j/88044216996?pwd=kG7ZHU0Pjtzdpca2pxjN3AEBCPXci3.1",
+            "style": "solid"
+          }
+        },
+        {
+          "id": "b397",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Meeting ID: 880 4421 6996<br> Passcode: pep4u<br> <br> One tap mobile<br> +14086380968,,83422548204# US (San Jose)<br> +16699006833,,83422548204# US (San Jose)<br></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b399",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s402",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q401",
+          "type": "faq-item",
+          "settings": {
+            "question": "8/29/25",
+            "answer": "<p><strong>Title: </strong>Common Autonomic Symptoms of Parkinson's Disease </p> <p><strong>Sponsor: </strong> n/a</p> <p><strong>Presenter: </strong>Ronak Vora, DO</p> <p><strong> Date:<br></strong> Friday, August 29, 2025<br> Time: 12:00 – 13:00 am PST<br> Format: Zoom Meeting</p> <strong>Topics Covered:</strong> Constipation, urinary urgency, sialorrhea, and neurogenic hypotension (nOH). Also, the date was 8/29 (not 9/29)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s403",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/ZclD_5WAwao?feature=oembed",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s405",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b404",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><a href=\"/wp-content/uploads/2025/08/AutonomicSymptomsofPD-Dr.-Vora.pdf\">Autonomic Symptoms of PD</a></p> <p><a href=\"/wp-content/uploads/2025/08/Managment-of-nOH.pdf\">Management of nOH</a></p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s407",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q406",
+          "type": "faq-item",
+          "settings": {
+            "question": "3/14/25: Helping Caregivers and People with Parkinson’s Find Strength, Connection, and Peace",
+            "answer": "<p><strong>Title:</strong> Helping Caregivers and People with Parkinson's Find Strength, Connection, and Peace </p> <p><strong>Sponsor: </strong> n/a</p> <p><strong>Presenter: </strong></p> <p>Terri Pease, PhD. Author, consultant, &amp; coach for those who care for spouses who have Parkinson’s and related neurological conditions</p> <p><strong> Date:<br></strong> Friday, March 14, 2025<br> Time: 10:00 – 11:00 am PST<br> Format: Zoom Meeting </p> <strong>Topics Covered:</strong> <ul> <li><em>Preserving love as Parkinson’s intrudes (emotional shifts, grief, connection preservation)</em></li> <li><em>Setting boundaries is an act of love (prioritizing self-care while providing loving support</em></li> <li><em>What the doctors don’t know about Parkinson’s</em> (behavioral changes, communication shifts, relationship dynamics)</li> </ul>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s409",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b408",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2025/02/Pease-HEADSHOT-1ACMedits-1.png",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s410",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/roInXJrIkkU?feature=oembed",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s412",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b411",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s414",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q413",
+          "type": "faq-item",
+          "settings": {
+            "question": "1/17/25: Finding the right neurologist for you",
+            "answer": "<p><strong>Title:</strong> Finding the right neurologist for you<br>An information and Q &amp; A session </p> <p><strong>Sponsor: </strong> n/a</p> <p><strong>Presenter: </strong> ​ Nita Chen, MD<br> Medical Director, Newport Neurology Associates, Division of Newport Concierge Physicians </p> <p><strong>Duration:</strong> 52 mins.</p> <p><strong>Summary:</strong></p> <p> Dr. Nita Chen is a neurologist who specializes in movement disorders. Dr. Chen received her medical degree from Albany Medical College in 2017. She then completed a neurology residency at UC Irvine (2021) and a movement disorders fellowship at the University of Florida (2023). </p> <p>Throughout her training, she has developed a special interest in Parkinson’s Disease, Dystonia, and Deep Brain Stimulation. What she loves most about these areas is how treatment and technology meet to provide an individualized plan. </p> <p>Dr. Chen uses her love of art to connect science with humanism and is known to use illustrations to demonstrate concepts of disease and treatment. </p> <p>Outside of the role of neurologist, she enjoys gardening, making ceramics, and exploring local crafting festivities. In another life without being plagued by sea sickness, she would be a marine biologist. For now, she’ll settle for her cat (Glia) who is reportedly known to act like a shark at times, or a puffer fish. </p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s415",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/CW1gWAb-UWk?feature=oembed",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s417",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b416",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s419",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q418",
+          "type": "faq-item",
+          "settings": {
+            "question": "10/11/24: Bladder and Bowel Control in Parkinson’s Disease",
+            "answer": "<p><strong>Title:</strong> Pelvic Floor</p> <p><strong>Sponsor: </strong> n/a</p> <p><strong>Presenter: </strong> ​Erica Presenter: Erica L. Vitek, MOT, OTR, BCB-PMD, PRPC </p> <p><strong>Duration:</strong> 55 mins.</p> <p><strong>Summary:</strong></p> <p>Challenges with bladder control and constipation are experienced by a high percentage of people living with Parkinson's disease. Let’s explore the many conservative options for treating a challenging bladder and bowel and learn techniques that can be implemented right away! </p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s420",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/DOMAWrlrwMY?feature=oembed",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s422",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b421",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s424",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q423",
+          "type": "faq-item",
+          "settings": {
+            "question": "3/3/23: Natural Therapies and Nutritional Requirements for PD",
+            "answer": "<p><strong>Title:</strong> Natural Therapies and Nutritional Requirements for PD</p> <p><strong>Sponsor: </strong> The Neuro Challenge</p> <p><strong>Presenter: </strong> ​Dr. Laurie Mischley</p> <p><strong>Duration:</strong> 27 mins.</p> <p><strong>Summary:</strong></p> <p>Dr. Mischley is an accomplished world renowned advocate of the neurological benefits of natural therapies and a diet of unprocessed foods. She has studied the unique nutritional needs of people with Parkinson’s showing a direct link between nutrition and Quality of Life scores. She asks the question: “Is there more that can be done to extend QoL beyond pharmaceutical drug or surgery? The answer – wait for it ….an unqualified Yes. </p> <p>Dr Mischley will demonstrate how daily activities and nutrition impact QoL. Statistics are used to measure how a wide range of parameters, including exercise and nutrition, may slow the progression of PD allowing people with Parkinson’s to enjoy greater autonomy and an improved QoL.</p> <p>For instance, people that exercise 6-7 days per week report 50% fewer symptoms. I hear you, six days a week may as well be daily. Rest assured; statistics demonstrate that 3-5 days per week helps. In this instance, as in ice cream treats, more is better.</p> <p>You will leave this webinar with explicit, achievable suggestions that will improve your QoL and slow the progression of this insidious brain disorder. For now, that’s the best we can hope for.</p> <p><strong>Resources</strong></p> <p><a href=\"https://lauriemischley.com/pro-pd\">Health Promotion for People with Parkinsonisms</a></p> <p><a href=\"https://pubmed.ncbi.nlm.nih.gov/28649620/\">Use of a self-rating scale of the nature and severity of symptoms in Parkinson's Disease (PRO-PD): Correlation with quality of life and existing scales of disease severity </a></p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s425",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/tY1MIDeRHnM?feature=oembed",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s427",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b426",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s429",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q428",
+          "type": "faq-item",
+          "settings": {
+            "question": "1/5/23: The War to Defeat PD",
+            "answer": "<p><strong>Title:</strong> The War to Defeat PD</p> <p><strong>Sponsor: </strong> Dr. Ray Dorsey; author of Ending Parkinson's Disease: A Prescription for Action</p> <p><strong>Presenter: </strong> ​Dr. Dorsey, a David M. Levy Professor of Neurology at the University of Rochester Medical Center </p> <p><strong>Duration:</strong> 45 mins.</p> <p><strong>Summary:</strong></p> <p>Brain disease is now recognized as the world's leading source of disability. Parkinson’s Disease (PD) is the fastest growing brain disease. As such, PD portends a looming healthcare disaster. The number of impacted patients has doubled to more than six million over the last twenty-five years and is projected to double again by 2040.</p> <p>Dr. Ray Dorsey, the author of Ending Parkinson's Disease: A Prescription for Action previews an action plan to prevent, care for, and treat Parkinson's disease which is now one of the great health challenges of our time.</p> <p>Dr. Dorsey advocates for actions needed to stem the current tidal wave. Dr. Dorsey envisions government-funded basic research along with Big Pharma investments that could replicate the success of similar actions that led to elimination of polio, now a long-forgotten scourge.</p> <p>Learn how environmental toxins are creating a global epidemic of PD. Harmful pesticides that increase the risk of Parkinson's continue to proliferate, many people remain undiagnosed and untreated, research funding stagnates, and the most effective treatment (carbidopa levodopa aka Sinemet/Rytary) is now a half century old.</p> <p><strong>Resources</strong></p> <p>YouTube: <a href=\"https://www.youtube.com/@TheRealTruthAboutHealth\">The Real Truth About Health</a></p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s430",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/OKVi7aClKrA",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s432",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b431",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s434",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q433",
+          "type": "faq-item",
+          "settings": {
+            "question": "10/7/23: Impact of Exercise on Cognition",
+            "answer": "<p><strong>Title:</strong> The Impact of Exercise on Cognition</p> <p><strong>Sponsor: </strong> UC San Diego School of Medicine</p> <p><strong>Presenter: </strong> ​​Dr. Amy Jak, Ph.D. Associate Professor of Psychiatry </p> <p><strong>Duration:</strong> 45 mins.</p> <p><strong>Summary:</strong></p> <p>Did you know that old folk like us represent 13% of the US population? Our #s have tripled over the last century. One of our beloved PEP4U members, Tippi, will celebrate her 100th birthday in just over five weeks. I thought that was remarkable until I read that the US has ~70,000 centenarians. That # will grow to over 835,000 when I reach that ripe age. </p> <p>However, part of looking forward to that milestone presumes that cognition will remain at least acceptable, if not better. So how do we get there? Yes, you guessed it, exercise. Regular physical activity reduces the risk and/or delays the onset of dementia. That doesn’t even include the social benefits, the sense of camaraderie, and the extra-family support that have demonstrated cognitive benefits. </p> <p>It’s never too late to start or increase your activities. As little as four hours of exercise per week has proven beneficial. And if that’s not enough, exercisers have larger gray and white matter mass (presumably in their cranium). Who amongst us wouldn’t give a limb for more gray/white matter? We all know how well walking works to delay the loss of motor control. Well, I learned that walking increases functional connectivity in your brain, which is associated with improved cognition. Something called neuroplasticity. </p> <p>And if you ever wondered about the benefits of Yoga and strength training, put your thinking cap on and think again. Both activities are associated with improved quality of life and cognition.</p> <p>One more surprise (not) – folks with a long history of watching TV had reduced cognitive functioning, particularly executive functioning. </p> <p>One more surprise (not) – folks with a long history of watching TV had reduced cognitive functioning, particularly executive functioning. </p> <p> So, turn off the T. Join your PEP4U family for an outdoor walk Tuesdays or Fridays …or call me, and I’ll meet you at the lake.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s435",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/gfL7bxPAarY",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s437",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b436",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s439",
+      "type": "faq",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q438",
+          "type": "faq-item",
+          "settings": {
+            "question": "9/2/22: Understanding the Progression of Parkinson's Disease",
+            "answer": "<p><strong>Title:</strong> Understanding the Progression of Parkinson's Disease</p> <p><strong>Sponsor: </strong> Parkinson's Foundation</p> <p><strong>Presenters: </strong> ​​Dr. Annie Killoran MD, MSc Clinical Professor of Neurology at the University of Iowa<br> Lance Wilson, MSS, LSW, C-SWHC, ASW-G Parkinson's Foundation Center of Excellence </p> <p><strong>Duration:</strong> 45 mins.</p> <p><strong>Summary:</strong></p> <p>Parkinson's Disease impacts every person living with it differently — from early signs to symptoms and progression. We've all heard that \"when you've met one person with Parkinson's, you've met one person with Parkinson's.\" This adage applies to disease onset, progression, motor, and non-motor symptoms. This broad diversity of symptoms and advances affects the 6 million individuals worldwide who live with the Disease. </p> <p>Just a note, there are nearly 8 billion people on planet Earth, so those of us with PD represent less than one in a thousand humans or 0.07% - we're special. </p> <p>So what does your journey ahead look like? We have no crystal ball to help, but we have a plethora of statistics to illuminate trends and define probabilities. </p> <p>This webinar defines subcategories of the 6,000,000 PD patients and then follows the progression of each group. For instance, if you're in the tremor-dominant group, then you can expect ….. watch the webinar and find out.</p> <p>Learn more about progression patterns, where you or your loved one tracks in the course of Parkinson's, and how to navigate changes along the way working alongside your care team. </p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s440",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/RzhGuPO-5T4",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s442",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b441",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>DISCLAIMER: The information provided is for educational purposes only. Please seek the advice of a medical professional for any questions you may have.</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

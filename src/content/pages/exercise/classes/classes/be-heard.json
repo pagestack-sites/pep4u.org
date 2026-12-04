@@ -1,0 +1,41 @@
+{
+  "title": "Be Heard!",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s150",
+      "type": "page-header",
+      "settings": {
+        "title": "Be Heard!",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s151",
+      "type": "image-text",
+      "settings": {
+        "title": "Speech &amp; Voice Class w/Lisa",
+        "eyebrow": "",
+        "text": "<p><strong>Live classes every 2nd &amp; 4th Saturday, 10:00 a.m. - 11:00 a.m.</strong></p> <p><strong>In person: </strong></p> <p> Art Room<br> Laguna Hills Community Center<br> 25555 Alicia Parkway<br> Laguna Hills, CA 92653</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p><p>Exercise class designed to work on techniques for Cognition, Communication, Swallowing, and strong Voice</p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/08/IMG_7059-cropped.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "tall",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

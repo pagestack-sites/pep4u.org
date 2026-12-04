@@ -1,0 +1,41 @@
+{
+  "title": "Yoga",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s148",
+      "type": "page-header",
+      "settings": {
+        "title": "Yoga for PD",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s149",
+      "type": "image-text",
+      "settings": {
+        "title": "Yoga for PD",
+        "eyebrow": "",
+        "text": "<p>Mondays 2-3 pm (not live streamed) with Cynthia</p> <p><strong>In person: </strong></p> <p>Group Exercise Studio<br> Laguna Niguel Family YMCA<br> 29831 Crown Valley Parkway<br> Laguna Niguel, CA 92677</p> <p>Thursdays 10-11 a.m. (not live streamed) with Susan</p> <p><strong>In person: </strong></p> <p>Florence Sylvester Senior Center<br> 23721 Moulton Pkwy<br> Laguna Hills, CA 92653</p> <p>Zoom live classes with Cynthia<br>Tuesdays, 11:30 a.m. - 12:00 p.m.</p> <p><strong>Online:</strong><br> <a href=\"https://us02web.zoom.us/j/486737666?pwd=bmRtSUtTZXFuN0ZzKzNFZDEvSVd3UT09\">Click to stream live on Zoom</a> </p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p> <hr/> <p><a href=\"/exercise/recorded-classes/recorded-yoga-classes/\">See recorded Yoga videos</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/07/IMG_6585-1200.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "tall",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Kerry Pickering",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s52",
+      "type": "profile",
+      "settings": {
+        "title": "Kerry Pickering, PT, DPT, NCS Bio",
+        "eyebrow": "",
+        "text": " <p>Dr. Kerry John Pickering, DPT is a passionate Doctor of Physical Therapy that is board certified in neurologic physical therapy. She earned her bachelor’s degree in neuroscience at the University of Southern California in 2007 and went on to earn her Doctorate of Physical Therapy at Northwestern University in 2009. She completed a residency in neurologic physical therapy at the University of Southern California and Rancho Los Amigos Rehabilitation Hospital in 2013. She became a Board-Certified Clinical Specialist in Neurologic Physical Therapy in 2014. She has worked in a variety of settings including outpatient, acute rehabilitation, acute care and in client’s homes. She is passionate about keeping people active who have a neurological condition. She also specializes in vestibular rehabilitation treating patients with dizziness and balance disorders. </p> <p>Dr. Pickering has also taught in multiple physical therapy graduate programs as an adjunct faculty member or lab instructor including Northwestern University, University of Southern California, California State University Long Beach, and Chapman University.</p> <p>Dr. Kerry Pickering is the founder and CEO of Connect Physical Therapy and Wellness, a company that offers physical therapy and wellness services to people with neurologic conditions in order to maximize and restore function. </p>",
+        "image": {
+          "src": "/wp-content/uploads/2025/11/Kerry-Pickering-head-shot-scaled.png",
+          "alt": "Kerry Pickering, PT, DPT, NCS Bio"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

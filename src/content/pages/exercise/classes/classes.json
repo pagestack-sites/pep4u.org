@@ -1,0 +1,43 @@
+{
+  "title": "List of Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s478",
+      "type": "page-header",
+      "settings": {
+        "title": "List of Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s477",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b476",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>YOGA FOR PD<br> Encompasses breath work, gentle movement and stretching, performed seated or standing. <br> <a href=\"/exercise/classes/classes/yoga-2/\">Learn more...</a></p> <p>STRENGTH, COORDINATION, AND CARDIO<br> Light-weight resistance equipment is used to strengthen and build endurance.<br> <a href=\"/exercise/classes/classes/196-2/\">Learn more...</a></p> <p>TREMBLE CLEFS<br> Therapeutic singing can improve your Voice Quality &amp; Volume, Breathing, Intelligibility &amp; Rate of Speech, and is FUN! .<br> <a href=\"/tclef/\">Learn more...</a></p> <p>BOXING FOR PD<br> Non-contact boxing moves build strength, coordination, flexibility, and endurance.<br> <a href=\"/exercise/classes/classes/boxing-for-pd/\">Learn more...</a> </p> <p>BIGGER &amp; STRONGER<br> A PD specific training program designed to maintain or restore skills that help improve everyday movements.<br> <a href=\"/exercise/classes/classes/bigger-and-stronger/\">Learn more...</a></p> <p>PEDALING FOR PARKINSON'S<br> Fast-paced indoor cycling challenges the cardiovascular system and can positively impact movement.<br> Medical release form required for class participation.<br> <a href=\"/exercise/classes/classes/pedaling-for-parkinsons/\">Learn more...</a></p> <p>BE HEARD!<br> Exercise class designed to work on techniques for Cognition, Communication, Swallowing, and strong Voice<br> <a href=\"/exercise/classes/classes/be-heard/\">Learn more...</a> </p> <p>WALKING FOR FITNESS<br> Outdoor exercise &amp; walking class using walking poles which will help you improve your posture, balance and endurance while getting a full-body workout!<br> We have a limited supply of Urban Poling Activator poles to try out during class, or bring your own Nordic walking poles.<br> Participation at instructor's discretion only. <br> <a href=\"/exercise/classes/classes/improve-your-moves-with-poles/\">Learn more...</a></p> <p>TAI CHI FOR PARKINSON'S<br> This class provides physical, mental and emotional training to help people living with Parkinson's live the best life possible.<br> <a href=\"/exercise/classes/classes/tai-chi-for-parkinsons/\">Learn more...</a></p> <p>IN THIS TOGETHER<br> Activities include aerobics, strength building, flexibility, posture, coordination, balance, cognition and FUN!<br> <a href=\"/exercise/classes/classes/in-this-together/\">Learn more...</a></p> <p>BRAIN &amp; BODY POWER<br> In this action-packed class, we focus on strengthening our bodies while keeping our minds sharp. With the use of rhythm and music, we target Parkinson's-specific exercises including large amplitude movements, balance, coordination and cardio-intense exercises, incorporating multi-tasking to enhance the brain-body connection. Expect to be challenged while having loads of fun!<br> <a href=\"/brain-body/\">Learn more...</a></p> <p>AMPLIFYING EXERCISE FOR PD</p> <p>The class is designed to address the challenges of living with PD, and amplify the benefits and hope offered through exercise and group interaction</p> <a href=\"/exercise/classes/classes/amplifying-exercise-for-pd/\">Learn more...</a> <p> SPEAK WITH INTENT!</p> <p>A class designed to work on techniques for Cognition, Communication, Swallowing and Strong Voice</p> <a href=\"/exercise/classes/classes/speak-with-intent/\">Learn more...</a> <p>MOVE OVER PARKINSON'S</p> <p>A fun, energetic exercise class designed to help individuals with Parkinson’s improve mobility, strength, and confidence in daily life. This class blends large-amplitude movements, postural training, balance work, coordination drills, strengthening, cardiovascular exercises and stretching to support functional mobility and overall well-being.<br> <a href=\"/move-over-parkinsons/\">Learn more...</a></p> <p>MOVE MÁS FUERTE<br> A fun and supportive class designed for people with Parkinson's disease to improve balance, flexibility, strength, and coordination in a friendly and encouraging environment with both English and Spanish instructions.</p> <p>Una clase divertida y de apoyo diseñada para que las personas con la enfermedad de Parkinson mejoren el equilibrio, la flexibilidad, la fuerza y la coordinación en un ambiente amigable y alentador con instrucciones en inglés y español.</p> <p><a href=\"/exercise/classes/classes/move-mas-fuerte-with-parkinsons/\">Learn more...</a></p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

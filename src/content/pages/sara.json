@@ -1,0 +1,27 @@
+{
+  "title": "Sara",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s134",
+      "type": "profile",
+      "settings": {
+        "title": "SARA GUTIERREZ",
+        "eyebrow": "",
+        "text": " <p>Certified Yoga Teacher RYT 200 &amp; RYT 500<br> Ayurvedic Health Coach <br>Zumba Gold </p> <p>Sara has over 10 years experience as an educator having graduated from Cal State Long Beach. Her ability to connect with people through compassion, empathy and movement has led her to explore coaching in boxing and mobility. Yoga is where she’s learned to bloom most. </p> <p>Through a love of natural remedies and holistic practices, Sara uses multiple modalities of healing to interpret her knowledge of Yoga and Ayurveda. Sara is an advocate for elevating your mind, body and spirit connection through movement. She helps her classes learn and explore the value and benefits of an Ayurvedic lifestyle. </p> <p>She is ranked in the art of French Kickboxing called Savate and she loves learning other martial arts. It has helped her interpret movement patterns to make things accessible to all!</p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/07/Sara-cropped.jpg",
+          "alt": "SARA GUTIERREZ"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Strength & Endurance",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s471",
+      "type": "page-header",
+      "settings": {
+        "title": "Strength and Endurance",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s472",
+      "type": "image-text",
+      "settings": {
+        "title": "Strength &amp; Endurance with Stephanie",
+        "eyebrow": "",
+        "text": "<p><strong>Live classes weekly on Wednesdays, 11:00 - 12:00 p.m.</strong></p> <p><strong>In person: </strong></p> <p>Lakeview Senior Center<br>20 Lake Rd.Irvine, CA 92604</p> <p><strong>Online:</strong></p> <p><a href=\"https://us02web.zoom.us/j/486737666?pwd=bmRtSUtTZXFuN0ZzKzNFZDEvSVd3UT09\">Click to stream live on Zoom</a> </p> <p>Registration Required - Irvine Lakeview Senior Center requires all interested participants to register for the class online or in person on the first day of class. To register online go to <a href=\"http://www.yourirvine.org/\">http://www.yourirvine.org/</a> to create an account. Use course # 90010</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p> <hr/> <p><a href=\"/exercise/recorded-classes/recorded-strength-coordination-cardio-classes/\">See recorded Strength, Coordination &amp; Cardio videos</a></p> <p>See our <a href=\"/exercise/recorded-classes/\">Recorded Classes</a> and work out whenever it's convenient.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/08/1-cardio-BJ-1.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "square",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s474",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "center",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b473",
+          "type": "quote",
+          "settings": {
+            "text": "“I wrote this to let you know we appreciate the attention you are giving to rehabilitate Parkinson’s patients.”",
+            "cite": "Thank you, Judy T."
+          }
+        }
+      ]
+    }
+  ]
+}

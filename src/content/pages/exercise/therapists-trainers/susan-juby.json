@@ -1,0 +1,27 @@
+{
+  "title": "Susan Juby",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s49",
+      "type": "profile",
+      "settings": {
+        "title": "Susan Juby",
+        "eyebrow": "",
+        "text": " <p><strong>Certified yoga therapist</strong></p> <p>Susan, C-IAYT, CYT 200, CYT 500, has loved teaching yoga over the last 20 years and passing her knowledge onto others but also learning from her clients. She has worked individually with clients one-on-one and with specialty groups including clients with cancer, heart conditions, Parkinson’s disease, and Musculo-skeletal pain.</p> <p>On the fun side she walks her senior dog (one of her best friends!), often with her husband (her best friend), loves her 2 children, and can’t think of anything better than reading a good book. She walks or hikes every day finding peace in nature and the outdoors. She believes that yoga teaches us instead of seeing our lives as the enemy to battle, rather allows us to be soft enough to flow with life’s current with present moment awareness to ultimately find that ever elusive sense of peace.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2022/12/Headshot20Juby_edited.jpg",
+          "alt": "Susan Juby"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

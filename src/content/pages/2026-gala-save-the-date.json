@@ -1,0 +1,72 @@
+{
+  "title": "2026 Gala Save the Date",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s43",
+      "type": "page-header",
+      "settings": {
+        "title": "Save the date for the 2026 12th Anniversary Gala",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s48",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b44",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>Celebrating the Strength of Our Community</h2> <p><em>Twelve years of moving forward, together.</em></p> <h2>Join us to celebrate twelve years of PEP4U.</h2> <p>Since 2014, we've offered 1,000 no-cost classes a year so people with Parkinson's can keep moving, keep their voices strong, and stay connected. <strong>Save the date for our 12th Anniversary Gala</strong>, \"Celebrating the Strength of Our Community,\" an evening of gourmet dinner, drinks, entertainment, and inspirational speakers.</p> <h3>Mark Your Calendar</h3> <ul> <li>Saturday, November 7, 2026 at 5:00 PM</li> <li>Crown Valley Community Center, 29751 Crown Valley Pkwy, Laguna Niguel, CA 92677</li> <li>Advance ticket sales start September 2026</li> </ul> <h3>Join the Celebration</h3> <ul> <li>Become a Gala sponsor and put your name behind free programs for our Parkinson's community. Review the <a href=\"/wp-content/uploads/2026/08/PEP4U_2026_Gala_Sponsor_Packet_08-05-26.pdf\">sponsor packet</a> to learn more.</li> <li>Bid on silent auction items including: travel packages, gourmet food baskets, a gift card tree, entertainment, sporting goods, and more.</li> <li>Spread the word to family, friends, and colleagues.</li> </ul>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b45",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/07/2026-Gala-feautred-image.jpg",
+              "alt": "2026 Gala Save the Date graphic"
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b46",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Become a Gala sponsor and put your name behind free programs for our Parkinson's community. Review the [sponsor packet] to learn more.</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b47",
+          "type": "button",
+          "settings": {
+            "label": "Complete the Sponsor Packet",
+            "href": "/wp-content/uploads/2026/08/PEP4U_2026_Gala_Sponsor_Packet_08-05-26.pdf",
+            "style": "solid"
+          }
+        }
+      ]
+    }
+  ]
+}

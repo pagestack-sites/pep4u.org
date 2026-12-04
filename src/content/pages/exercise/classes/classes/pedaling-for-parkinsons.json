@@ -1,0 +1,83 @@
+{
+  "title": "Pedaling for Parkinson’s",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s458",
+      "type": "page-header",
+      "settings": {
+        "title": "Pedaling for Parkinson's",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s464",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b459",
+          "type": "heading",
+          "settings": {
+            "text": "Pedaling for Parkinson's with Matt",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b460",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><strong>Weekly on Mondays, 12:30 - 1:30 p.m.</strong></p> <p><strong>In person: </strong></p> <p>Group Exercise Studio<br> Laguna Niguel Family YMCA<br> 29831 Crown Valley Parkway<br> Laguna Niguel, CA 92677</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b461",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Fast-paced indoor cycling challenges the cardiovascular system and can positively impact movement.</p> <p><a href=\"/exercise/class-participation-requirements/#cycling\">Medical release form required for class participation.</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b462",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/IMG_6557-2.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b463",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/Pedaliing_IMG_6542-adj.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Class Schedule",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s500",
+      "type": "page-header",
+      "settings": {
+        "title": "Class Schedule",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s498",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b497",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Map</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s499",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://calendar.google.com/calendar/embed?src=c_268356e477f59cb19edc591e311ca728be1633c5ab038b537cdb854deb0577ac%40group.calendar.google.com&ctz=America%2FLos_Angeles",
+        "shape": "tall",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    }
+  ]
+}

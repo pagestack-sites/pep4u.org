@@ -1,0 +1,280 @@
+{
+  "name": "Parkinson's Exercise Program (PEP4U)",
+  "tagline": "Exercise, education and peer support for people living with Parkinson's, free to every participant.",
+  "announcement": "",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/",
+      "children": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Classes for Parkinson’s",
+          "href": "/exercise/"
+        },
+        {
+          "label": "Recorded Classes",
+          "href": "/exercise/recorded-classes/"
+        },
+        {
+          "label": "Class Participation Forms",
+          "href": "/exercise/class-participation-requirements/"
+        },
+        {
+          "label": "Class Schedule",
+          "href": "/exercise/class-calendar/"
+        }
+      ]
+    },
+    {
+      "label": "Classes",
+      "href": "/exercise/classes/classes/",
+      "children": [
+        {
+          "label": "CLASS DESCRIPTIONS",
+          "href": "/exercise/classes/classes/"
+        },
+        {
+          "label": "Class Schedule",
+          "href": "/exercise/class-calendar/"
+        },
+        {
+          "label": "Class Participation Forms",
+          "href": "/exercise/class-participation-requirements/"
+        },
+        {
+          "label": "Bigger & Stronger",
+          "href": "/exercise/classes/classes/bigger-and-stronger/"
+        },
+        {
+          "label": "Boxing for PD",
+          "href": "/exercise/classes/classes/boxing-for-pd/"
+        },
+        {
+          "label": "Pedaling for Parkinson’s",
+          "href": "/exercise/classes/classes/pedaling-for-parkinsons/"
+        },
+        {
+          "label": "Walking for Fitness",
+          "href": "/exercise/classes/classes/improve-your-moves-with-poles/"
+        },
+        {
+          "label": "Strength & Movement",
+          "href": "/exercise/classes/classes/strength-movement/"
+        },
+        {
+          "label": "Strength & Endurance",
+          "href": "/exercise/classes/classes/196-2/"
+        },
+        {
+          "label": "Be Heard!",
+          "href": "/exercise/classes/classes/be-heard/"
+        },
+        {
+          "label": "Speak with Intent!",
+          "href": "/exercise/classes/classes/speak-with-intent/"
+        },
+        {
+          "label": "Yoga for PD",
+          "href": "/exercise/classes/classes/yoga-2/"
+        },
+        {
+          "label": "Tai Chi for Parkinson’s",
+          "href": "/exercise/classes/classes/tai-chi-for-parkinsons/"
+        },
+        {
+          "label": "In this Together",
+          "href": "/exercise/classes/classes/in-this-together/"
+        },
+        {
+          "label": "Brain & Body Power",
+          "href": "/brain-body/"
+        },
+        {
+          "label": "Amplifying Exercise for PD",
+          "href": "/exercise/classes/classes/amplifying-exercise-for-pd/"
+        },
+        {
+          "label": "Move Over Parkinson’s",
+          "href": "/move-over-parkinsons/"
+        },
+        {
+          "label": "Move Más Fuerte with Parkinson’s",
+          "href": "/exercise/classes/classes/move-mas-fuerte-with-parkinsons/"
+        },
+        {
+          "label": "Tremble Clefs",
+          "href": "/tclef/"
+        }
+      ]
+    },
+    {
+      "label": "Instructors",
+      "href": "/exercise/therapists-trainers/tricia-dr-brown/",
+      "children": [
+        {
+          "label": "Tricia",
+          "href": "/exercise/therapists-trainers/tricia-dr-brown/"
+        },
+        {
+          "label": "Gabi",
+          "href": "/exercise/therapists-trainers/gabi/"
+        },
+        {
+          "label": "Cathy",
+          "href": "/exercise/therapists-trainers/cathy/"
+        },
+        {
+          "label": "Cynthia",
+          "href": "/exercise/therapists-trainers/cynthia/"
+        },
+        {
+          "label": "Stephanie",
+          "href": "/exercise/therapists-trainers/stephanie/"
+        },
+        {
+          "label": "Vaishali",
+          "href": "/exercise/therapists-trainers/vaishali/"
+        },
+        {
+          "label": "Jane",
+          "href": "/exercise/therapists-trainers/jane/"
+        },
+        {
+          "label": "Matt",
+          "href": "/exercise/therapists-trainers/matt-bustillos/"
+        },
+        {
+          "label": "Lisa",
+          "href": "/exercise/therapists-trainers/lisa-lachance/"
+        },
+        {
+          "label": "Sara",
+          "href": "/sara/"
+        },
+        {
+          "label": "Jessica",
+          "href": "/exercise/therapists-trainers/jessica/"
+        },
+        {
+          "label": "Karen Skipper",
+          "href": "/exercise/therapists-trainers/karen-skipper-ks/"
+        },
+        {
+          "label": "Kerry Pickering",
+          "href": "/kerry-pickering/"
+        },
+        {
+          "label": "Susan Juby",
+          "href": "/exercise/therapists-trainers/susan-juby/"
+        }
+      ]
+    },
+    {
+      "label": "Education",
+      "href": "/sample-page/",
+      "children": [
+        {
+          "label": "What is Parkinson’s Disease?",
+          "href": "/sample-page/"
+        },
+        {
+          "label": "PD Education Hour",
+          "href": "/education0/education/pd-education-hour/"
+        },
+        {
+          "label": "Resources",
+          "href": "/education0/education/resource/"
+        }
+      ]
+    },
+    {
+      "label": "About Us",
+      "href": "/peer-support0/peer-support/",
+      "children": [
+        {
+          "label": "Peer Support",
+          "href": "/peer-support0/peer-support/"
+        },
+        {
+          "label": "Board of Directors",
+          "href": "/about/about1/board/"
+        },
+        {
+          "label": "Our History",
+          "href": "/about/about1/our-history/"
+        },
+        {
+          "label": "PEP4U in the News",
+          "href": "/about/about1/pep4u-in-the-news/"
+        }
+      ]
+    },
+    {
+      "label": "Donate",
+      "href": "/donate/donate-2/",
+      "children": [
+        {
+          "label": "Donate (Ralphs)",
+          "href": "/donate/donate-2/"
+        },
+        {
+          "label": "Donate",
+          "href": "/donate/donate-2/how-to-donate/"
+        },
+        {
+          "label": "Our Sponsors",
+          "href": "/donate/donate-2/our-sponsors/"
+        },
+        {
+          "label": "Volunteer Opportunities",
+          "href": "/donate/donate-2/volunteering-2/"
+        }
+      ]
+    },
+    {
+      "label": "Gala 2026",
+      "href": "https://pep4u-gala-2026.raiselysite.com/",
+      "children": []
+    }
+  ],
+  "ctaLabel": "Donate",
+  "ctaHref": "https://pep4u-2025-spring-into-summer-campaign.raiselysite.com/en/",
+  "address": "32565 B Golden Lantern, Suite #194, Dana Point, CA 92629",
+  "phone": "949-264-3341",
+  "email": "info@pep4u.org",
+  "timeZone": "America/Los_Angeles",
+  "footerLinks": [
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/pep4ugym"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@pep4ugym601"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/pep4ugym/"
+    },
+    {
+      "label": "Vimeo",
+      "href": "https://vimeo.com/641626850?share=copy"
+    }
+  ],
+  "journalTitle": "Journal",
+  "journalIntro": "Projects, notes and news from the studio.",
+  "eventsTitle": "Events",
+  "eventsIntro": "Talks, open evenings and workshops. Everyone welcome.",
+  "turnstileSiteKey": "",
+  "commentsSite": "",
+  "commentsService": "https://comments.pagestack.dev",
+  "logo": {
+    "src": "/wp-content/uploads/2023/02/Pep4U_MainLogo.png",
+    "alt": "PEP4U"
+  },
+  "taxId": "87-1408850"
+}

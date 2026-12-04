@@ -1,0 +1,427 @@
+{
+  "title": "2026 Gala Gallery",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s35",
+      "type": "page-header",
+      "settings": {
+        "title": "2026 Gala Gallery",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s34",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b1",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>Celebrating the Strength of Our Community</h2> <p><em>Twelve years of moving forward, together.</em></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b2",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/20261107_181440.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b3",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2721.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b4",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_4131.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b5",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2748.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b6",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2838.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b7",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_0249-Ginas-son-speech.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b8",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_7451-Happy-table-of-friends.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b9",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_6188-volunteers.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b10",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/20261107_Check-out-hard-at-work-volunteers.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b11",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/17512-Happy-gala-table-guests.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b12",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_4132-Boxer-film-lady.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b13",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2806-Full-view-of-gala-paddle-raise.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b14",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2746-food-service-buffet.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b15",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/773530532051059187.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b16",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2745.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b17",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2735.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b18",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2797.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b19",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_0237-Dennis-Kuhl.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b20",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/17475-Auction-Items.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b21",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_6223-Founders-Awards.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b22",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_4136-Gina-Stassi.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b23",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2774-shopping-auction-items.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b24",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/image0-Fun-selfie-of-happy-table.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b25",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_0254.png",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b26",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2733.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b27",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2720.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b28",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_4750.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b29",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_4128-Check-in-volunteers.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b30",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_0208-appetizers-and-smiles.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b31",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_4794-Enjoying-gala.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b32",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_4730_Full-view-of-auction-items.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b33",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/IMG_2771-shopping-auction-items-2.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}

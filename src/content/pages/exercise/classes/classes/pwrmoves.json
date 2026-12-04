@@ -1,0 +1,67 @@
+{
+  "title": "PWR!Moves",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s129",
+      "type": "page-header",
+      "settings": {
+        "title": "Recorded PWR!Moves Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s133",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b130",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>PWR!Moves</h2> <p>(Description goes here)</p> <p><a href=\"/exercise/recorded-classes/\">Back to recorded video overview</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b131",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/PWRMoves-with-Aimee.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b132",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/PWRMoves-with-Gabi.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}

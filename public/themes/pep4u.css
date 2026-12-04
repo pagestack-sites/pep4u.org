@@ -1,0 +1,23 @@
+/* Theme: PEP4U. Their green and sky blue, deepened enough to carry white text; Poppins headings. */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap");
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #f1f7ec;
+  --color-ink: #1f2a2e;
+  --color-muted: #55636a;
+  --color-line: #dfe8e2;
+  --color-accent: #3f7a12;
+  --color-accent-ink: #ffffff;
+  --color-inverse-bg: #0b7489;
+  --color-inverse-ink: #ffffff;
+
+  --font-display: "Poppins", system-ui, sans-serif;
+  --font-body: "Nunito Sans", system-ui, sans-serif;
+  --weight-display: 700;
+  --tracking-display: -0.01em;
+  --leading-display: 1.15;
+  --case-display: none;
+
+  --radius: 10px;
+  --radius-button: 999px;
+}

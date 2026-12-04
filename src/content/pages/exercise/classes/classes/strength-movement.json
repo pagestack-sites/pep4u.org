@@ -1,0 +1,41 @@
+{
+  "title": "Strength & Movement",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s83",
+      "type": "page-header",
+      "settings": {
+        "title": "Strength and Movement with Parkinson's",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s84",
+      "type": "image-text",
+      "settings": {
+        "title": "Strength &amp; Movement with Sara",
+        "eyebrow": "",
+        "text": "<p><strong>Live classes weekly on Thursdays, 11:00 - 12:00 p.m.</strong></p> <p><strong>In person: </strong></p> <p>Rancho Senior Center<br>3 Ethel Coplen WayIrvine, CA 92604</p> <p><strong>Online:</strong></p> <p><a href=\"https://us02web.zoom.us/j/486737666?pwd=bmRtSUtTZXFuN0ZzKzNFZDEvSVd3UT09#success=\">Click to stream live on Zoom</a> </p> <p>Registration Required - Irvine Rancho Senior Center requires all interested participants to register for the class online or in person on the first day of class. To register online go to <a href=\"Click to stream live on Zoom\">http://www.yourirvine.org/</a> to create an account. Use course # 90010</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2024/03/Strength-and-Movement.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "tall",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

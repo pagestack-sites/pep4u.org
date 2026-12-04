@@ -1,0 +1,43 @@
+{
+  "title": "¡Vamos a mover!",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s147",
+      "type": "page-header",
+      "settings": {
+        "title": "¡Vamos a mover!",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s146",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b145",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Introducing PEP4U's first ever Spanish-speaking class: \"Let's Move!\". Taught by Valeria Abarca, a licensed physical therapist and native Spanish speaker, this class will focus on applying evidence-based activities to promote mental and physical mobility for people living with Parkinson’s disease. Activities include: balance, stretching, large-amplitude exercises, cognitive and functional-task training.</p> <p>Clase de Ejercicio para el Parkinson: ¡Vamos a mover! Presentamos la primera clase de PEP4U en español: ¡Vamos a mover! Impartido por Valeria Abarca, una fisioterapeuta licenciada y hablante nativa de español, esta clase se centrará en actividades basadas en la evidencia para promover la movilidad mental y física de personas que viven con la enfermedad de Parkinson. Las actividades incluyen: equilibrio, estiramientos, ejercicios de gran amplitud, y entrenamiento de tareas cognitivas y funcionales.</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

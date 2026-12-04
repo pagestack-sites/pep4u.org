@@ -1,0 +1,246 @@
+{
+  "title": "Recorded Yoga Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s206",
+      "type": "page-header",
+      "settings": {
+        "title": "Recorded Yoga Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s211",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b207",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>Yoga for PD</h2>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b208",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Encompasses breath work, gentle movement and stretching, performed seated or standing.</p> <p><a href=\"/exercise/recorded-classes/\">Back to recorded video overview</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b209",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><a href=\"https://us02web.zoom.us/rec/share/lMNk5m6gQdtFMG9hRbm2mL54PUo_otOim_AwB579d5NPQHwSTYllxOCcOfCS8VNd.l7rNLb7JiKCe7ClG\">Watch the recording on Zoom</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b210",
+          "type": "paragraph",
+          "settings": {
+            "text": "<ul> <li> <p>Cynthia Price, PT<br> March 14, 2023</p> </li> <li> <p>Cynthia Price, PT<br> March 7, 2023</p> </li> <li> <p>Cynthia Price, PT<br> February 28, 2023</p> </li> <li> <p>Cynthia Price, PT<br> February 21, 2023</p> </li> <li> <p>Cynthia Price, PT<br> February 7, 2023</p> </li> <li> <p>Cynthia Price, PT<br> January 31, 2023</p> </li> </ul>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s212",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/llc3ChwoKEI",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s213",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/llc3ChwoKEI",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s214",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/dxgEzd35P0E",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s215",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/b6xxzZEGFZo",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s216",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/Am4edKK1pIA",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s217",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/OsexFUOj0_4",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s219",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b218",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><a href=\"https://us02web.zoom.us/rec/share/lMNk5m6gQdtFMG9hRbm2mL54PUo_otOim_AwB579d5NPQHwSTYllxOCcOfCS8VNd.l7rNLb7JiKCe7ClG\">Watch the recording on Zoom</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b220",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>Yoga for PD</h2> <p>Encompasses breath work, gentle movement and stretching, performed seated or standing.</p> <p><a href=\"/exercise/recorded-classes/\">Back to recorded video overview</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b221",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/1-25-21.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b222",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Yoga.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b223",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_9_2024-8_28_50-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b224",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_9_2024-8_38_19-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b225",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_9_2024-8_41_34-AM.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}

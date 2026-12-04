@@ -1,0 +1,27 @@
+{
+  "title": "Karen Skipper KS",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s58",
+      "type": "profile",
+      "settings": {
+        "title": "KAREN M. SKIPPER, MT-BC",
+        "eyebrow": "",
+        "text": " <p><strong>Karen Skipper is a Board Certified Music Therapist</strong> who has maintained a thriving private music therapy practice for over 40 years.</p> <p>Karen graduated from California Lutheran College, Thousand Oaks ,CA with a Bachelor of Arts in Music. During her studies at Cal Lutheran, she became aware of the field of music therapy and felt called to use music as a tool for healing. After graduating from CLC, Karen attended Arizona State University, Tempe, AZ to earn an equivalency in Music Therapy. An equivalency was the method established by the National Association of Music Therapy to allow students who had already completed a degree program to get the additional required coursework and apply for music therapy internship. Karen’s professor at ASU was Betty Isern Howery, one of the early pioneers of music therapy. Karen successfully completed internship at St. Joseph State Hospital in St. Joseph, MO. 1979. </p> <p>Upon completion of internship, Karen moved to Orange County, CA. During the next seventeen years, she worked as a music therapist for several health care institutions including Saddleback Memorial Hospital, St. Joseph Hospital, Beverly Manor SNF and South County Adult Day Services. </p> <p>After the birth of her second child in 1996, Karen realized that it was time to fulfill her dream of starting her own private music therapy practice. Since that time, she has established a reputation in the community as an expert in the field of music therapy with older adults. In 2010, Karen assumed the position of director of the Orange County Tremble Clefs, a therapeutic singing group for people with Parkinson’s disease and their care partners. She also established the OK Chorale, a therapeutic singing group for people with dementia. </p> <p>Karen serves seniors in Residential Care Facilities, Adult Day Health Care Centers, Assisted Living, Memory Care Communities and Hospice. </p> <p>She holds certification with the Certification Board for Music Therapists. She also has advanced training in Neurologic Music Therapy. Karen has worked with people of many ages with a variety of diagnoses. She has extensive experience with Parkinson’s disease, Alzheimer’s disease, CVA, and depression. She has also worked with people with Post Traumatic Stress Disorder, traumatic brain injury, learning disabilities, psychiatric disorders and people on the autism spectrum. </p> <p>Karen is excited to join the team at PEP4U and add the benefits of music therapy for people with Parkinson’s and their care partners to the many programs that they offer. </p>",
+        "image": {
+          "src": "/wp-content/uploads/2025/07/Karen-BD-Directing-1-scaled.jpg",
+          "alt": "KAREN M. SKIPPER, MT-BC"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

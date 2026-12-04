@@ -1,0 +1,128 @@
+{
+  "title": "Class Participation Forms",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s486",
+      "type": "page-header",
+      "settings": {
+        "title": "Class Participation Forms",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s490",
+      "type": "image-text",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "text": "<p>Participants</p><p><a href=\"/wp-content/uploads/2025/04/PEP4U_Registration_Waiver_v8_revised_04-09-2025.pdf\">Registration Form</a></p><p><a href=\"/wp-content/uploads/2023/08/PEP4U_Medical_Form_v4_revised_08-06-23.pdf\">Medical History Form</a></p><p><a href=\"/wp-content/uploads/2023/03/Cycling-medical-clearance-PEP4U-v2.pdf\">Cycling Medical Clearance Form</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/03/Ernie-2-at-Jump-Start-2021-06-26.jpeg",
+          "alt": ""
+        },
+        "side": "left",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b487",
+          "type": "button",
+          "settings": {
+            "label": "Download",
+            "href": "/wp-content/uploads/2025/04/PEP4U_Registration_Waiver_v8_revised_04-09-2025.pdf",
+            "style": "solid"
+          }
+        },
+        {
+          "id": "b488",
+          "type": "button",
+          "settings": {
+            "label": "Download",
+            "href": "/wp-content/uploads/2023/08/PEP4U_Medical_Form_v4_revised_08-06-23.pdf",
+            "style": "outline"
+          }
+        },
+        {
+          "id": "b489",
+          "type": "button",
+          "settings": {
+            "label": "Download",
+            "href": "/wp-content/uploads/2023/03/Cycling-medical-clearance-PEP4U-v2.pdf",
+            "style": "outline"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s492",
+      "type": "image-text",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "text": "<p>Volunteers &amp; Care Partners</p><p><a href=\"/wp-content/uploads/2023/08/PEP4U_Volunteer_Waiver_v4_revised_08-06-2023.pdf\">Liabilty Waiver</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/10/IMG_3094-adjusted.jpg",
+          "alt": ""
+        },
+        "side": "left",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b491",
+          "type": "button",
+          "settings": {
+            "label": "Download",
+            "href": "/wp-content/uploads/2023/11/PEP4U_Volunteer_Waiver_v5_revised_10-30-2023.pdf",
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s495",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b493",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h4>Class participant survey</h4> <p>Please only access and fill this out if you are a current PEP4U exercise class participant</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b494",
+          "type": "button",
+          "settings": {
+            "label": "Take Survey",
+            "href": "https://forms.gle/Gz9uHrsT75xvkwFq8",
+            "style": "solid"
+          }
+        }
+      ]
+    }
+  ]
+}

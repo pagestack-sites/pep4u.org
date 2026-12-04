@@ -1,0 +1,27 @@
+{
+  "title": "Aimee",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s447",
+      "type": "profile",
+      "settings": {
+        "title": "AIMEE HOSTETTER, PTA",
+        "eyebrow": "",
+        "text": " <p>Physical Therapist Assistant<br> Home Health Rehabilitation, Mission Viejo</p> <p>Aimee Hostetter is a Physical Therapist Assistant and a Certified NCSF Personal Trainer. She has been involved with PEP4U since its inception over 4 years ago. Recently, she became certified for LSVT BIG and BIG For Life. Her goal is to help participants be as independent and active as possible with activities of daily living in order to enjoy whatever their passions may be. Aimee lives with her husband of 27 years and has three children. Her hobbies include cycling, soccer (LA Galaxy and Liverpool!), and traveling.</p> <br><br><br><br><br><br><br><br><br><br>",
+        "image": {
+          "src": "/wp-content/uploads/2022/12/Headshot-Aimee-Hostetter.jpg",
+          "alt": "AIMEE HOSTETTER, PTA"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

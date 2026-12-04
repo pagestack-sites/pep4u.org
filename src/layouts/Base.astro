@@ -1,0 +1,100 @@
+---
+// The site frame: theme, announcement bar, header, footer. Every page renders inside it.
+// The theme is one stylesheet in public/themes; Theme settings (src/data/theme.json) layer on top.
+import siteFile from '../data/site.json';
+import settingsFile from '../data/theme.json';
+import { fontPairings } from '../data/themes';
+import { siteNow, siteZone } from '../lib/dates';
+import { plainText, safeColor } from '../lib/text';
+import { bestOn, parseColor } from '../lib/contrast';
+import '../styles/base.css';
+import '../styles/blocks.css';
+import '../styles/site.css';
+import { liveGlobal } from '@pirateandfox/pagestack/live';
+const site = await liveGlobal('site', siteFile); // the saved file in the editor, the imported one in the build
+const settings = await liveGlobal('theme', settingsFile);
+interface Props { title: string; description?: string; announcement?: boolean; theme?: string }
+const { title, description, announcement = true, theme } = Astro.props;
+const here = Astro.url.pathname.replace(/\/?$/, '/');
+const year = siteNow().getUTCFullYear();
+const themeName = theme || settings.theme || 'plain';
+const fonts = settings.fonts ? fontPairings[settings.fonts] : undefined;
+// Settings become variables over the theme's own. Only values that are plainly colours get through.
+const vars = [
+  safeColor(settings.accent) && `--color-accent: ${settings.accent};`,
+  safeColor(settings.accentInk) && `--color-accent-ink: ${settings.accentInk};`,
+  // A custom accent with no text colour set gets whichever of white or near-black reads better on it.
+  safeColor(settings.accent) && !settings.accentInk && parseColor(settings.accent) && `--color-accent-ink: ${bestOn(settings.accent)};`,
+  fonts && `--font-display: ${fonts.display}; --font-body: ${fonts.body}; --weight-display: ${fonts.weight};`,
+].filter(Boolean).join(' ');
+const pageTitle = title === 'Home' ? `${site.name} — ${site.tagline}` : `${plainText(title)} — ${site.name}`;
+---
+<!doctype html>
+<html lang="en" data-tz={siteZone} data-corners={settings.corners || undefined} data-buttons={settings.buttons || undefined} data-spacing={settings.spacing || undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link id="theme" rel="stylesheet" href={`/themes/${themeName}.css`} />
+    {fonts && <link rel="stylesheet" href={fonts.url} />}
+    {vars && <style set:html={`:root { ${vars} }`} />}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    {announcement && site.announcement && <p class="announce" set:html={site.announcement} />}
+    <header class="header">
+      <div class="wrap header__inner">
+        <a class="brand" href="/">{site.logo?.src ? <img class="brand__logo" src={site.logo.src} alt="" /> : null}<span class="brand__name">{site.name}</span></a>
+        <nav class="nav" aria-label="Main">
+          {site.nav.map((l: any) => l.children?.length ? (
+            <div class="nav__group">
+              <button class="nav__toggle" type="button" aria-expanded="false" aria-current={l.children.some((c: any) => c.href === here) ? 'page' : undefined}>{l.label}<span class="nav__caret" aria-hidden="true"></span></button>
+              <div class="nav__panel">{l.children.map((c: any) => <a href={c.href} aria-current={here === c.href ? 'page' : undefined}>{c.label}</a>)}</div>
+            </div>
+          ) : <a href={l.href} aria-current={here === l.href ? 'page' : undefined}>{l.label}</a>)}
+        </nav>
+        <a class="btn" href={site.ctaHref}>{site.ctaLabel}</a>
+        <details class="menu">
+          <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+          <nav class="menu__panel" aria-label="Main">
+            {site.nav.map((l: any) => l.children?.length ? (
+              <details class="menu__group"><summary>{l.label}</summary>{l.children.map((c: any) => <a href={c.href}>{c.label}</a>)}</details>
+            ) : <a href={l.href}>{l.label}</a>)}
+            <a class="btn" href={site.ctaHref}>{site.ctaLabel}</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div class="footer__about"><a class="brand" href="/">{site.logo?.src ? <img class="brand__logo" src={site.logo.src} alt="" /> : null}<span class="brand__name">{site.name}</span></a><p>{site.tagline}</p></div>
+          {site.address && <div><h2>Visit</h2><p>{site.address}</p></div>}
+          {(site.phone || site.email) && <div><h2>Contact</h2><ul>{site.phone && <li><a href={`tel:${site.phone.replace(/[^\d+]/g, '')}`}>{site.phone}</a></li>}{site.email && <li><a href={`mailto:${site.email}`}>{site.email}</a></li>}</ul></div>}
+          {site.footerLinks.length > 0 && <div><h2>Elsewhere</h2><ul>{site.footerLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>}
+        </div>
+        <div class="footer__base"><span>© {year} {site.name}{site.taxId && <> · Tax ID {site.taxId}</>}</span><span>Built with PageStack</span></div>
+      </div>
+    </footer>
+    <script>import '../scripts/site.ts';</script>
+    <script>
+      // Dropdowns: open on hover and keyboard focus (CSS), and on click or tap here.
+      for (const b of document.querySelectorAll<HTMLButtonElement>('.nav__toggle')) {
+        b.addEventListener('click', () => {
+          const open = b.getAttribute('aria-expanded') !== 'true';
+          for (const o of document.querySelectorAll('.nav__toggle')) o.setAttribute('aria-expanded', 'false');
+          b.setAttribute('aria-expanded', String(open));
+        });
+      }
+      document.addEventListener('click', (e) => {
+        if (!(e.target as Element).closest('.nav__group')) for (const o of document.querySelectorAll('.nav__toggle')) o.setAttribute('aria-expanded', 'false');
+      });
+    </script>
+  </body>
+</html>

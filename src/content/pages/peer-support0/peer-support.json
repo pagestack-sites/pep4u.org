@@ -1,0 +1,87 @@
+{
+  "title": "Peer Support",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s375",
+      "type": "page-header",
+      "settings": {
+        "title": "Peer Support",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s378",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b376",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>PEP4U organizes social events for participants, care partners and their families 2-3 times/year. Past events include activities like luau, kayaking, pickleball and more.</p> <p>People with Parkinson's find camaraderie among all participants and the spirit of mutual help when needed.</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b377",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b379",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Coffee Chat</p> <p><a href=\"/peer-support0/peer-support/#coffee\">Coffee Chat</a></p> <p>Join us for our twice-monthly Coffee Chat. We get together to connect with each other and discuss topics of interest which can be either related to PD or unrelated.</p> <p>We meet at the <a href=\"https://agewellseniorservices.org/senior-centers/fssc/\">Florence Sylvester Senior Center</a> in Laguna Hills. It's near Polly's Pies. </p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b380",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Upcoming Meeting Dates &amp; Times</p> <p> 10:00 a.m. Wednesday, September 2<br> 10:00 a.m. Wednesday, September 16</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b381",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2025/07/At-Florence-1024x576.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b382",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><strong>Questions?</strong><br> Contact Dave Salahi at <a href=\"mailto:dsalahi@pep4u.org\">info@pep4u.org</a> or <br>714-337-8581</p> <p><strong><a href=\"/peer-support0/peer-support/\">Florence Sylvester Senior Center</a></strong><br>23721 Moulton Pkwy<br> Laguna Hills, CA 92653</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "2026 Gala Recognition",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s42",
+      "type": "page-header",
+      "settings": {
+        "title": "2026 Gala Recognition",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s38",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b36",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2026/11/Gala-2026-Header-1200-x-360-px.png",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b37",
+          "type": "heading",
+          "settings": {
+            "text": "Thank you to our donors and volunteers",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b39",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>Silent Auction and Raffle Donors</h2> <p>Aquarium of the Pacific<br>Barclay Theater<br>Bob Baker<br>Bridging the Gap<br>Cheesecake Factory<br>Cognitive Care Solutions<br>Dorner Family Vineyard<br>Ecluse Wines<br>Festival of the Arts and Pageant of the Masters<br>In-n-Out Burger<br>Jerry Miller<br>Jodey Dugan<br>John King<br>Katie Shreve <br>Kerry and Michael Keen <br>Kings Fish House<br>LA Opera <br>Laguna Niguel Car Wash<br>Los Viajeros Winery<br>Massage Envy<br>Michelle and Gary Massing<br>Monarch Beach Golf Links<br>Mother’s Market – Laguna Woods<br>North Italia<br>Pacific Symphony<br>Pasadena Playhouse<br>Patricia Brown<br>PF Changs <br>Ruths Chris Steakhouse<br>San Juan Hills Golf Club<br>Selkirk Sport<br>Skirball Museum<br>Sonia Machado-Hines - Black++ productions<br>Sprouts Farmer’s Market<br>Target Mission Viejo<br>Tehachapi Winery<br>The Coach House<br>The Johnson Family<br>The Massing Family<br>The Tusan Family<br>Trader Joe’s – Laguna Niguel <br>TruMedical Solutions<br>Villa Roma Market &amp; Restaurant<br>Whole Foods Market – Laguna Niguel</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b40",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>Volunteers</h2> <p>Kylie Abad<br>Angelie Albinao<br>SayDee Alcala<br>Farah Basmagi<br>Natalie Bickel<br>Kaitlin Blam<br>Matthew Blam<br>Tricia Brown<br>Patty Carran<br>Kerry Collins<br>Thu Do<br>Thomas Fountain<br>Roberta Franke<br>Gabi Frei<br>Natalie Frei<br>Sophie Hameed<br>Caitlyn Huynh<br>Caitlynn Ignacio<br>Brandon Kaminski<br>Katelyn Keen<br>Kerry Keen<br>Michael Keen<br>Susan Khanpour<br>Gretchen Kirby<br>Matthew Kyi<br>Rachel Lam<br>Brenda Lopez<br>Michelle Massing<br>Jerry Miller<br>Aurella Nahue<br>Kyle Navarro<br>Brandon Nguyen<br>Raian Ohtaka<br>Yesun Park<br>Natalie Rice<br>Melissa Rios<br>Justin Sako<br>Aleena Santos<br>Cathy Sheetz<br>David Soto<br>Bert Spangenthal<br>Debbie Spangenthal<br>Gina Stassi<br>Ryan Tagle<br>Kapria Tea<br>Steven Tran<br>Naomi Ventura<br>Jonathan Vincencio<br>Britney Vitangcol<br>Kevin Yee</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

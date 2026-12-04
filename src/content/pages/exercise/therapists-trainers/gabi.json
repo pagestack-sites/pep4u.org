@@ -1,0 +1,27 @@
+{
+  "title": "Gabi",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s450",
+      "type": "profile",
+      "settings": {
+        "title": "GABI FREI, PT",
+        "eyebrow": "",
+        "text": " <p>Physical Therapist<br> MemorialCare Saddleback Medical Center, Laguna Hills</p> <p>Adjunct Faculty member, Chapman University Department of Physical Therapy </p> <p>Gabi was born and raised in Switzerland and came to the USA with her husband in 1993. She works as a Physical Therapist at Saddleback Outpatient Rehabilitation in Laguna Hills, with a focus on oncologic rehabilitation as well as patients with a variety of diagnoses including Parkinson’s disease. Gabi is a certified lymphedema therapist, and is also certified in treating individuals with PD with the LSVT BIG and the PWR! methods. In addition, she is an Adjunct Faculty member at Chapman University, where she instructs Physical Therapist Students in Acute Care Medicine. Her hobbies include traveling, dancing, cooking, reading, volunteering and spending time with her family.</p> <p>Gabi is a member of the PEP4U Board of Directors, and also holds the position of Steering Committee Chair person. She strives to engage and motivate PEP4U participants to exercise regularly, while keeping it fun. She likes to share her love of dancing with the class, and incorporates different styles - ranging from Salsa to line dancing to doing the macarena and more - into her exercise classes. Come on out and 'MOVE TO THE GROOVE' with us! </p>",
+        "image": {
+          "src": "/wp-content/uploads/2022/11/Gabi-Frei.jpg",
+          "alt": "GABI FREI, PT"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

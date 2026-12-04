@@ -1,0 +1,27 @@
+{
+  "title": "Jane",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s443",
+      "type": "profile",
+      "settings": {
+        "title": "JANE KERR",
+        "eyebrow": "Certified Tai Chi Instructor",
+        "text": " <p>Jane Kerr has taught Tai Chi for Parkinson’s for over 18 years and holds certifications from Kujiweza Healing Arts Institute, specializing in Tai Chi for Parkinson’s, The Tiger Eye Claw School of Tibetan Style Tai Chi/Qigong and the Evidence-based Tai Chi Moving For Better Balance Fall Prevention certification from the Oregon Research Institute. She has taught classes to individuals and at Stanford Medical Center, the City of Palo Alto, the County of Santa Clara, The Villages Golf and Country Club, Moldaw Residences, Midpen Housing, Parkinson’s Association of Orange County and many other community organizations. Jane works to give people living with Parkinson’s the ability to live their best life. </p>",
+        "image": {
+          "src": "/wp-content/uploads/2022/12/Jane_Kerr_edited.jpg",
+          "alt": "JANE KERR"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

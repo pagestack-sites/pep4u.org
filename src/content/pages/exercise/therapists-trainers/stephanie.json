@@ -1,0 +1,27 @@
+{
+  "title": "Stephanie",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s446",
+      "type": "profile",
+      "settings": {
+        "title": "STEPHANIE WILLETE",
+        "eyebrow": "",
+        "text": " <p> NCSF Certified Personal Trainer<br> Boxing Instructor </p> <p>Stephanie has been involved in boxing and physical fitness for the past 25 years. She is a certified Personal Trainer through NCSF and ISSA as well as an ISSA certified Sports Nutritionist.</p> <p>Stephanie is a retired boxer holding the California Golden Gloves title in 2005, California Regional Champ 2005, Desert Show Down Champ in 2004, Azteca Champ 2003, also winning The Blue and Gold Series and more. </p> <p>She trains boxers and teaches the fine art of boxing to kids, men and women. Stephanie is new to the Parkinson’s family of trainers but loves watching each person reach their goals, day by day and step by step.</p> <p>Stephanie is also an Interior Designer with a Bachelors degree in Fine Arts and Interior Design from CSU, Chico. She has a wonderful husband and 2 adorable kids that keep her on her toes.</p> <p>“Train hard, win easy” in fitness and life.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2022/12/StephanieProfile3_edited_edited.jpg",
+          "alt": "STEPHANIE WILLETE"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

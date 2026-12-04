@@ -1,0 +1,43 @@
+{
+  "title": "Fall into Winter Year-End Drive",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s67",
+      "type": "page-header",
+      "settings": {
+        "title": "Fall into Winter Year-End Drive",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s66",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b65",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h4>Fall into Winter Year-End Drive</h4> <p><a href=\"https://fall-into-winter-year-end-drive.raiselysite.com/\">Year-End Drive</a></p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

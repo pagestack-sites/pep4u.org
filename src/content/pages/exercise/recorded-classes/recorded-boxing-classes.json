@@ -1,0 +1,102 @@
+{
+  "title": "Recorded Boxing Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s227",
+      "type": "page-header",
+      "settings": {
+        "title": "Recorded Boxing Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s228",
+      "type": "image-text",
+      "settings": {
+        "title": "Boxing",
+        "eyebrow": "",
+        "text": "<p>Non-contact boxing moves build strength, coordination, flexibility, and endurance.</p> <p><a href=\"/exercise/recorded-classes/\">Back to recorded video overview</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/07/2-11-23.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s233",
+      "type": "gallery",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "masonry",
+        "columns": "3",
+        "lightbox": true,
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "g229",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/11-26-22.jpg",
+              "alt": ""
+            },
+            "caption": ""
+          }
+        },
+        {
+          "id": "g230",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_7_2024-10_28_50-AM.jpg",
+              "alt": ""
+            },
+            "caption": ""
+          }
+        },
+        {
+          "id": "g231",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_7_2024-10_36_59-AM.jpg",
+              "alt": ""
+            },
+            "caption": ""
+          }
+        },
+        {
+          "id": "g232",
+          "type": "photo",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/01/Graphic_1_7_2024-10_53_31-AM.jpg",
+              "alt": ""
+            },
+            "caption": ""
+          }
+        }
+      ]
+    }
+  ]
+}

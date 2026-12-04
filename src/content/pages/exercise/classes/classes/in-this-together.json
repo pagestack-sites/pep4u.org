@@ -1,0 +1,67 @@
+{
+  "title": "In this Together",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s152",
+      "type": "page-header",
+      "settings": {
+        "title": "In this Together",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s157",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b153",
+          "type": "heading",
+          "settings": {
+            "text": "In This Together Class Schedule",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b154",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><strong>Live classes Thursdays, 10:45 - 11:45 a.m.</strong></p> <p><strong>In person: </strong></p> <p>Group Exercise Studio<br> Dorothy Visser Senior Center<br> 117 Avenida Victoria<br> San Clemente, CA 92672</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b155",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Activities include aerobics, strength building, flexibility, posture, coordination, balance, cognition and FUN!</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b156",
+          "type": "quote",
+          "settings": {
+            "text": "“So grateful that I found that class ( In This Together ) I am new to this and this is wonderful.”",
+            "cite": "Kathy B."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { articles } from '../../lib/content';
+import siteFile from '../../data/site.json';
+import { liveGlobal } from '@pirateandfox/pagestack/live';
+const site = await liveGlobal('site', siteFile); // the saved file in the editor, the imported one in the build
+const list = await articles();
+const [first, ...rest] = list;
+---
+<Base title={site.journalTitle} description={site.journalIntro}>
+  <section class="sec page-header bg--muted"><div class="wrap"><div class="sec-head"><h1>{site.journalTitle}</h1>{site.journalIntro && <p class="lede">{site.journalIntro}</p>}</div></div></section>
+  <section class="sec">
+    <div class="wrap stack">
+      {first && <ArticleCard a={first} layout="row" />}
+      {rest.length > 0 && <ul class="articles__grid" style="--cols: 3">{rest.map((a) => <li><ArticleCard a={a} /></li>)}</ul>}
+      {!list.length && <p class="muted">Nothing here yet.</p>}
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,27 @@
+{
+  "title": "Lisa Lachance",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s143",
+      "type": "profile",
+      "settings": {
+        "title": "LISA LACHANCE",
+        "eyebrow": "Speech & Language Pathologist, MA CCC-SLP",
+        "text": " <p>Lisa graduated with a master’s degree in Communication Disorders from the University of Maine and has been a Speech-Language Pathologist for 30+ years. She has specialized in working with adults with a variety of neurological diagnoses. She worked at a local hospital here in Southern California for 22 years, and currently is a Clinical Assistant Professor at Chapman University in the graduate school for Communication Science and Disorders. </p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/06/Lisa-LaChance-headshot.jpg",
+          "alt": "LISA LACHANCE"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

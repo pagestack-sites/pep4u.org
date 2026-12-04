@@ -1,0 +1,27 @@
+{
+  "title": "Cathy",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s449",
+      "type": "profile",
+      "settings": {
+        "title": "CATHY SHEETZ, PT, DPT",
+        "eyebrow": "Physical Therapist",
+        "text": " <p>Cathy has been a physical therapist for more than 30 years. She has worked in many different areas including acute care, outpatient, home health, skilled nursing, and neuro rehab. She enjoys clinical education and is an adjunct faculty member at Chapman University’s DPT program. Cathy is a certified LSVT BIG clinician. Years ago she started a Parkinson’s exercise class at Saddleback Hospital’s outpatient rehab clinic. She has three grown children and enjoys spending time with them whenever possible. Other hobbies include traveling, cooking, reading, and exercising.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2022/11/Cathy-Sheetz.jpg",
+          "alt": "CATHY SHEETZ, PT, DPT"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

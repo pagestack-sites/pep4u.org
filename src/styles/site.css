@@ -1,0 +1,68 @@
+/*
+  PEP4U's own additions on top of the starter: the logo beside the name, dropdown menus, and a
+  calmer type scale. Colours come from the theme (public/themes/pep4u.css).
+*/
+:root {
+  --step-3: clamp(1.5rem, 1.25rem + 1.1vw, 2rem);
+  --step-4: clamp(1.8rem, 1.4rem + 1.6vw, 2.5rem);
+  --step-5: clamp(2.1rem, 1.6rem + 2.2vw, 3rem);
+  --space-section: clamp(3rem, 6vw, 5rem);
+}
+
+/* Brand: logo and name */
+.brand { display: inline-flex; align-items: center; gap: 0.75rem; color: var(--color-accent); }
+.brand__logo { height: clamp(2.75rem, 6vw, 3.75rem); width: auto; }
+.brand__name { font-size: clamp(1rem, 0.85rem + 0.6vw, 1.3rem); line-height: 1.15; max-width: 16ch; }
+.footer .brand { color: inherit; }
+.footer .brand__logo { background: #fff; border-radius: 50%; padding: 3px; }
+.header__inner { min-height: 5.5rem; gap: 1.25rem; }
+
+/* Dropdown menus */
+.nav { gap: 0.25rem; align-items: center; }
+.nav > a, .nav__toggle { padding: 0.55rem 0.7rem; border-radius: 8px; }
+.nav__group { position: relative; }
+.nav__toggle { display: inline-flex; align-items: center; gap: 0.4rem; background: none; border: 0; cursor: pointer; color: var(--color-muted); font: 600 0.95rem/1 var(--font-body); }
+.nav > a { font-weight: 600; }
+.nav__toggle:hover, .nav__toggle[aria-current="page"], .nav > a:hover, .nav > a[aria-current="page"] { color: var(--color-accent); }
+.nav__caret { width: 0.45rem; height: 0.45rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.15s ease; }
+.nav__panel {
+  position: absolute; top: calc(100% + 0.35rem); left: 0; z-index: 30; min-width: 15rem; max-height: min(70vh, 34rem); overflow-y: auto;
+  display: none; padding: 0.5rem; background: var(--color-bg); border: 1px solid var(--color-line); border-radius: var(--radius);
+  box-shadow: 0 18px 40px -20px rgb(0 0 0 / 0.35);
+}
+.nav__group:last-child .nav__panel, .nav__group:nth-last-child(2) .nav__panel { left: auto; right: 0; }
+.nav__panel::before { content: ""; position: absolute; inset: -0.5rem 0 auto; height: 0.5rem; }
+.nav__group:hover .nav__panel, .nav__group:focus-within .nav__panel, .nav__toggle[aria-expanded="true"] + .nav__panel { display: grid; }
+.nav__group:hover .nav__caret, .nav__toggle[aria-expanded="true"] .nav__caret { transform: translateY(1px) rotate(225deg); }
+.nav__panel a { padding: 0.5rem 0.75rem; border-radius: 6px; text-decoration: none; color: var(--color-ink); font-size: 0.93rem; white-space: nowrap; }
+.nav__panel a:hover, .nav__panel a[aria-current="page"] { background: var(--color-surface); color: var(--color-accent); }
+@media (max-width: 1100px) { .nav__toggle, .nav > a { padding-inline: 0.45rem; font-size: 0.9rem; } .brand__name { display: none; } }
+@media (max-width: 860px) { .brand__name { display: block; } }
+
+/* Mobile menu groups */
+.menu__panel { max-height: calc(100vh - 6rem); overflow-y: auto; }
+.menu__group > summary { list-style: none; cursor: pointer; padding: 0.6rem 0; font-weight: 600; border-bottom: 1px solid var(--color-line); }
+.menu__group > summary::-webkit-details-marker { display: none; }
+.menu__group > summary::after { content: "+"; float: right; color: var(--color-muted); }
+.menu__group[open] > summary::after { content: "–"; }
+.menu__group a { display: block; padding: 0.5rem 0 0.5rem 1rem !important; font-weight: 400 !important; }
+
+/* Text: images inside text keep to the column, content reads comfortably */
+.rich img { border-radius: var(--radius); height: auto; }
+.sec--content .rich { max-width: 72ch; }
+.sec--content.bg--accent a:not(.btn), .sec--content.bg--inverse a:not(.btn) { color: inherit; }
+.image-text__media, .profile__photo { border-radius: var(--radius); overflow: hidden; }
+.page-header h1 { font-size: var(--step-4); }
+.rich table { border-collapse: collapse; width: 100%; }
+.rich td, .rich th { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--color-line); vertical-align: top; text-align: left; }
+
+/* Pictures inside text keep a sensible size; long text beside a picture starts at the top */
+.flow > figure img, .flow .rich img { max-height: 30rem; width: auto; max-width: 100%; }
+.image-text .wrap, .profile .wrap { align-items: start; }
+.image-text__media { position: sticky; top: 7rem; }
+.profile__name { font-size: var(--step-3); }
+
+/* Sponsor logos: whole logo on white, not cropped */
+#logos .card__media { aspect-ratio: 3 / 2; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+#logos .card__media img { object-fit: contain; padding: 1.25rem; }
+#logos .card__body { font-size: var(--step--1, 0.9rem); }

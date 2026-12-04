@@ -1,0 +1,27 @@
+{
+  "title": "Cynthia",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s448",
+      "type": "profile",
+      "settings": {
+        "title": "CYNTHIA PRICE, C-IAYT, ERYT-500,YACEP",
+        "eyebrow": "",
+        "text": " <p> Cynthia is a certified yoga therapist, wellness coach, meditation guide, and somatic mindfulness educator working with adults and athletes who live with injury, illness, pain, and stress, to achieve health and well-being goals. She uses the ancient wisdoms of Yoga and Ayurveda combined with modern scientific evidence-based practices to support clients through life's challenges and transitions. </p> <p> Her approach is gentle and compassionate. She encourages you to progress in tune with your own body’s innate wisdom. For over 20+ years she has witnessed clients improve their physical, mental and spiritual strength, flexibility, balance, fitness and quality of life with yoga. She is especially passionate about developing your mindfulness skills and abilities to reduce stress and regulate your nervous system. </p> <p> She is drawn to the care of people and groups living with nervous system disorders including fibromyalgia, Parkinson’s disease, IBS and MS to name a few. </p>",
+        "image": {
+          "src": "/wp-content/uploads/2022/12/Headshot20Price20new_edi.jpg",
+          "alt": "CYNTHIA PRICE, C-IAYT, ERYT-500,YACEP"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

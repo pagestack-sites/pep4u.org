@@ -1,0 +1,141 @@
+{
+  "title": "Donate (Rx)",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s254",
+      "type": "page-header",
+      "settings": {
+        "title": "Donate",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s259",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "inverse",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b255",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>How Can I Help?</p> <p>As a small community-based non-profit organization, we rely on the generosity of our local community members to sustain our operations and help fuel our growth to other parts of Orange County. 100% of your donation will directly support our programs. </p> <p>All PEP4U sponsorships of $1,000 and above will receive special recognition including advertising and PEP4U promotional items. Also, employers often will provide matching programs for charitable contributions. Please contact us if you have questions or ideas about donations, grants, or sponsorships.</p> <p>With your generous support, PEP4U can continue to engage our members, improve their overall sense of well-being, provide opportunities for socialization, and help prevent the isolation that often accompanies the disease.</p> <p>THANK YOU FOR YOUR GENEROSITY!</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b256",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/09/IMG_7169-cropped-1000.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b257",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Ways to Help</p> <ul> <li>Set up a recurring donation.</li> <li>Make a donation in honor of or in memory of someone.</li> <li>Donate either by credit card or direct bank withdrawal.</li> <li>Donate anonymously if you prefer.</li> </ul>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b258",
+          "type": "button",
+          "settings": {
+            "label": "Donate",
+            "href": "https://pep4u-2025-spring-into-summer-campaign.raiselysite.com/en/",
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s261",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b260",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Example button code using button style 1c Donate</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s268",
+      "type": "image-text",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "text": "<p>Prefer to Write a Check?</p> <p><strong>Send your check to:</strong></p> <p>PEP4U<br> 32565 B Golden Lantern, Suite #194<br> Dana Point, CA 92629 </p> <p>Tax ID: 87-1408850</p> <p>Or contact us at:<br> 949-264-3341<br> <a href=\"mailto:info@pep4u.org\">info@pep4u.org</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/10/Depositphotos_4825212_1200.jpg",
+          "alt": ""
+        },
+        "side": "left",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s265",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b263",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>In Honor or Memory</p> <p> If you would like to give a donation in honor or memory of someone, we will send you a donation gift certificate to give to your recipient. Just email us after you’ve donated and let us know their name, address and any special message you want to include.</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b264",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>photo goes here</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

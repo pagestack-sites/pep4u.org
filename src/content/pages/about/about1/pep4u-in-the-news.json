@@ -1,0 +1,102 @@
+{
+  "title": "PEP4U in the News",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s359",
+      "type": "page-header",
+      "settings": {
+        "title": "PEP4U in the News",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s353",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b352",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Keynote Speakers</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s354",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://www.youtube.com/embed/kbLpgnVzq8k?si=9jD5mPhIZPivTyil",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s357",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b355",
+          "type": "heading",
+          "settings": {
+            "text": "PEP4U in the News",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b356",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>This ABC7 SoCal Strong segment recognizes everyday heroes who go above and beyond to create a better community. PEP4U was featured as one of those organizations that make a difference in the community.</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s358",
+      "type": "embed",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "url": "https://abc7.com/video/embed/?pid=10960669",
+        "shape": "wide",
+        "caption": "",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    }
+  ]
+}

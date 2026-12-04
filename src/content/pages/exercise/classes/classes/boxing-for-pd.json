@@ -1,0 +1,62 @@
+{
+  "title": "Boxing for PD",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s467",
+      "type": "page-header",
+      "settings": {
+        "title": "Boxing for Parkinson's Disease",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s468",
+      "type": "image-text",
+      "settings": {
+        "title": "Boxing for PD",
+        "eyebrow": "",
+        "text": "<p>Non-contact boxing moves build strength, coordination, flexibility, and endurance.</p> <p>Join us in the gym or online.</p> <h2>Boxing - with Stephanie</h2> <p>Thursdays, 2:00 - 3:00 p.m.</p> <p>In person:</p> <p>Group Exercise Studio<br>Laguna Niguel Family YMCA<br>29831 Crown Valley Parkway<br>Laguna Niguel, CA 92677</p> <p><strong>Online:</strong></p> <p><a href=\"https://us02web.zoom.us/j/486737666?pwd=bmRtSUtTZXFuN0ZzKzNFZDEvSVd3UT09\">Click to stream live on Zoom</a></p> <hr/> <h2>Boxing - with Jessica</h2> <p>Time: Mondays 9:00-10:00 </p> <p>In person:</p> <p>Group Exercise Studio<br>Los Alamitos Community Center<br>10911 Oak Street<br>Los Alamitos, CA 90720</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p> <hr/> <p><a href=\"/exercise/recorded-classes/recorded-boxing-classes/\">See recorded Boxing videos</a></p> <p>See our <a href=\"/exercise/recorded-classes/\">Recorded Classes</a> and work out whenever it's convenient.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/08/Boxing-w-Stephanie-w-Nate.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "tall",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s470",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "center",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b469",
+          "type": "quote",
+          "settings": {
+            "text": "“I am really enjoying the boxing and the cycling classes very much!”",
+            "cite": "Vicki B."
+          }
+        }
+      ]
+    }
+  ]
+}

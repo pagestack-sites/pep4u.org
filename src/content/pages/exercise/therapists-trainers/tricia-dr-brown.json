@@ -1,0 +1,27 @@
+{
+  "title": "Tricia (Dr. Brown)",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s451",
+      "type": "profile",
+      "settings": {
+        "title": "PATRICIA (TRICIA) S. BROWN, PT, DPT, NCS",
+        "eyebrow": "",
+        "text": " <p>Clinical Assistant Professor<br> Chapman University<br> Department of Physical Therapy </p> <p>Patricia S. Brown, PT, DPT, NCS is a licensed physical therapist. She received her Bachelor of Science in Physical Therapy from California State University Long Beach and her Doctor of Physical Therapy from Western University in Pomona. She is certified by the American Board of Physical Therapy Specialists in Neurology since 1999. Currently she is an Associate Clinical Professor teaching future health care professionals in the Doctor of Physical Therapy Program at Chapman University’s Rinker Health Science Campus in Irvine. </p> <p>She has a passion for both rehabilitation and wellness applied to those with Parkinson’s disease. She is a certified LSVT BIG clinician and a faculty trainer for LSVT Global. She teaches nationally and internationally physical and occupational therapists the LSVT BIG treatment approach for persons with PD. She is also a certified PWR! Clinician, a graduate of the National Parkinson’s Foundation (NPF) Allied Team in Training (ATTP) for PD, and a graduate of the Parkinson’s Foundation Faculty Training Workshop. Dr. Brown is currently a member of the PEP4U Board of Directors and PEP4U Steering Committee. </p>",
+        "image": {
+          "src": "/wp-content/uploads/2022/11/Patricia-Brown.jpg",
+          "alt": "PATRICIA (TRICIA) S. BROWN, PT, DPT, NCS"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

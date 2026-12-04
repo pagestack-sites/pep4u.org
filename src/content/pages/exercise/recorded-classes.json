@@ -1,0 +1,136 @@
+{
+  "title": "Recorded Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s479",
+      "type": "page-header",
+      "settings": {
+        "title": "Recorded Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s480",
+      "type": "image-text",
+      "settings": {
+        "title": "YOGA FOR PD",
+        "eyebrow": "",
+        "text": "<p>Encompasses breath work, gentle movement and stretching, performed seated or standing.</p> <p><a href=\"/exercise/recorded-classes/recorded-yoga-classes/\">See recorded yoga classes</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/09/IMG_3159-Yoga-803.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "square",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s481",
+      "type": "image-text",
+      "settings": {
+        "title": "BOXING FOR PD",
+        "eyebrow": "",
+        "text": "<p>Non-contact boxing moves build strength, coordination, flexibility, and endurance.</p> <p><a href=\"/exercise/recorded-classes/recorded-boxing-classes/\">See recorded boxing classes</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/09/Boxing-w-Stephanie-w-Nate-790-1.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "square",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s482",
+      "type": "image-text",
+      "settings": {
+        "title": "STRENGTH, COORDINATION, AND CARDIO",
+        "eyebrow": "",
+        "text": "<p>Light-weight resistance equipment is used to strengthen and build endurance.</p> <p><a href=\"/exercise/recorded-classes/recorded-strength-coordination-cardio-classes/\">See recorded Strength, Coordination and Cardio classes.</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/09/IMG_3582_cropped.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "square",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s483",
+      "type": "image-text",
+      "settings": {
+        "title": "BIGGER &amp; STRONGER",
+        "eyebrow": "",
+        "text": "<p>A PD specific training program designed to maintain or restore skills that help improve everyday movements.</p> <p><a href=\"/exercise/recorded-classes/recorded-bigger-and-stronger/\"></a>See recorded Bigger &amp; Stronger classes.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/09/1-CROPPED.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "square",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s484",
+      "type": "image-text",
+      "settings": {
+        "title": "TAI CHI FOR PARKINSON'S",
+        "eyebrow": "",
+        "text": "<p>This class provides physical, mental and emotional training to help people living with Parkinson's live the best life possible.</p> <p><a href=\"/exercise/recorded-classes/recorded-tai-chi-classes/\">See recorded Tai Chi videos</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/08/Tai-Chi.jpeg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s485",
+      "type": "image-text",
+      "settings": {
+        "title": "MOVE TO THE GROOVE",
+        "eyebrow": "",
+        "text": "<p>A variety of exercises that incorporate large amplitude movements, coordination, balance, agility, and cognitive challenges. Simple dance routines will be included throughout class.</p> <p><a href=\"/exercise/recorded-classes/move-to-the-groove-recorded-videos/\">See recorded Move to the Groove classes.</a></p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/08/IMG_6713-MoveGroove-cropped.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "square",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

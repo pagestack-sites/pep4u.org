@@ -1,0 +1,67 @@
+{
+  "title": "HIIT and FIT Recorded Classes",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s165",
+      "type": "page-header",
+      "settings": {
+        "title": "HIIT and FIT Recorded Classes",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s169",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b166",
+          "type": "paragraph",
+          "settings": {
+            "text": "<h2>HIIT and FIT</h2> <p>High Intensity Interval Training (HIIT) involves repeated short bouts of high intensity exercise (jumping, punching, fast footwork) intermingled with lower intensity active rest periods. Everything in the class will be body weight, no equipment needed. We will get your heart pumping and get you moving better and faster!</p> <p><a href=\"/exercise/recorded-classes/\">Back to Recorded Videos page</a></p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b167",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/HITTFITT.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b168",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2023/07/HITTFITT2.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}

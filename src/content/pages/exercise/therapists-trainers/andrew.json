@@ -1,0 +1,27 @@
+{
+  "title": "Andrew",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s445",
+      "type": "profile",
+      "settings": {
+        "title": "ANDREW DEMING",
+        "eyebrow": "",
+        "text": " <p>NCSF Certified Personal Trainer<br> Rock Steady Boxing Certified Trainer</p> <p>Andrew has worked with specialized populations (such as individuals with Parkinson's Disease) in the fitness world for over 8 years. He has studied both the methods of physical therapy and specialty exercise in order to be able to create workout programs that serve individuals specific needs. </p> <p>Andrew has studied the effects of exercise on physical and mental health and is passionate about integrating it into workout programs. He believes that form and function are more important than numbers. You will see him using creative training methods such as boxing in order to get the whole body moving, all while having fun!</p> <br><br><br><br><br><br><br><br><br><br>",
+        "image": {
+          "src": "/wp-content/uploads/2022/12/AndrewDeming_cropped.jpg",
+          "alt": "ANDREW DEMING"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    }
+  ]
+}

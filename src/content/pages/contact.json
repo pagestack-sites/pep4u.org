@@ -1,0 +1,94 @@
+{
+  "title": "Contact",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s346",
+      "type": "page-header",
+      "settings": {
+        "title": "Contact Us",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "contact-form",
+      "type": "form",
+      "settings": {
+        "title": "Send us a message",
+        "eyebrow": "",
+        "intro": "<p>Or call <a href=\"tel:+19492643341\">949-264-3341</a>, or email <a href=\"mailto:info@pep4u.org\">info@pep4u.org</a>.</p>",
+        "formName": "Contact form",
+        "button": "Send",
+        "success": "<p>Thank you. We have your message and will be in touch.</p>",
+        "notice": "",
+        "next": "/thanks/",
+        "layout": "side",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "cf1",
+          "type": "form-field",
+          "settings": {
+            "label": "Name",
+            "kind": "text",
+            "required": true,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "half"
+          }
+        },
+        {
+          "id": "cf2",
+          "type": "form-field",
+          "settings": {
+            "label": "Email",
+            "kind": "email",
+            "required": true,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "half"
+          }
+        },
+        {
+          "id": "cf3",
+          "type": "form-field",
+          "settings": {
+            "label": "Phone",
+            "kind": "phone",
+            "required": false,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "full"
+          }
+        },
+        {
+          "id": "cf4",
+          "type": "form-field",
+          "settings": {
+            "label": "Message",
+            "kind": "textarea",
+            "required": true,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

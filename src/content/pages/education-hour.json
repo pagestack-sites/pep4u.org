@@ -1,0 +1,95 @@
+{
+  "title": "Education Hour",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s76",
+      "type": "page-header",
+      "settings": {
+        "title": "Education Hour",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s75",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b68",
+          "type": "heading",
+          "settings": {
+            "text": "Bladder and Bowel Control in Parkinson’s Disease",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b69",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>An informative Q &amp; A session </p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b70",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Challenges with bladder control and constipation are experienced by a high percentage of people living with Parkinson's disease. These symptoms can significantly affect daily quality of life sometimes even greater than motor symptoms and for some, increase the care burden on their loved ones.</p> <p>It may affect one's ability to participate in exercise programs, ability to leave the house and/or travel, sleep through the night, and feel comfortable in your personal relationships. Let’s explore the many conservative options for treating a challenging bladder and bowel and learn techniques that can be implemented right away! </p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b71",
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "/wp-content/uploads/2024/09/vitek-erica-head-shot-202057-800-h.jpg",
+              "alt": ""
+            },
+            "caption": "",
+            "ratio": "auto"
+          }
+        },
+        {
+          "id": "b72",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Date: Friday, October 11 <br> Time: 10 am to 11am PST<br> Speaker: Erica L. Vitek, MOT, OTR, BCB-PMD, PRPC ist </p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b73",
+          "type": "divider",
+          "settings": {
+            "style": "line",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b74",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p> PEP4U is fortunate to have as our guest, Erica Vitek, Occupational Therapist and National Speaker on Parkinson’s Disease and pelvic floor dysfunction. Please click on the links to learn more about Erica. </p> <p><a href=\"/wp-content/uploads/2024/09/Ericas-bio-9.2023.pdf\"> Erica Vitek bio</a></p> <p><a href=\"/wp-content/uploads/2024/09/CV_Erica-Vitek_7.2024.pdf\"> Erica Vitek CV</a></p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "title": "Parkinson's Exercise Program for You",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s519",
+      "type": "image-text",
+      "settings": {
+        "title": "Mission",
+        "eyebrow": "",
+        "text": "<p>To improve the Quality of Life for those living with Parkinson's Disease through:</p> <ul> <li>Exercise</li> <li>Education</li> <li>Peer Support</li> </ul>",
+        "image": {
+          "src": "/wp-content/uploads/2023/08/Poling-with-Gabi.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "wide",
+        "background": "inverse",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "gala",
+      "type": "image-text",
+      "settings": {
+        "title": "Thank You for Making Our 12th Anniversary Gala Unforgettable!",
+        "eyebrow": "",
+        "text": "<p>On November 7, our community filled the room to celebrate twelve years of PEP4U, and you made it a night we will never forget. Thanks to our guests, sponsors, donors, and volunteers, the Gala raised <strong>$75,000 net</strong>, bringing us closer to our goal of $110,000.</p><p>We are also grateful to Dennis Kuhl, Chairman of Angels Baseball, for joining us as our guest speaker.</p><p>We are not quite there yet, and gifts to this year's Gala still count. Every dollar helps keep our classes free for everyone living with Parkinson's.</p><ul><li><a href=\"/donate/donate-2/our-sponsors/\">View Sponsors</a></li><li><a href=\"/thankyou/\">See Our Donors and Volunteers</a></li><li><a href=\"/2026-gala-gallery/\">Check out photos from the Gala</a></li></ul>",
+        "image": {
+          "src": "/wp-content/uploads/2026/07/2026-Gala-feautred-image-homepage.png",
+          "alt": "PEP4U 12th Anniversary Gala, Saturday 7 November 2026, 5:00 PM"
+        },
+        "side": "right",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "gala-b",
+          "type": "button",
+          "settings": {
+            "label": "Make a Gala Donation",
+            "href": "https://pep4u-gala-2026.raiselysite.com/donate",
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gala-totals",
+      "type": "stats",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "",
+        "background": "default",
+        "padding": "compact",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "gala-t1",
+          "type": "stat",
+          "settings": {
+            "value": "$75,000",
+            "label": "raised, net"
+          }
+        },
+        {
+          "id": "gala-t2",
+          "type": "stat",
+          "settings": {
+            "value": "$110,000",
+            "label": "Goal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s530",
+      "type": "image-text",
+      "settings": {
+        "title": "Exercise",
+        "eyebrow": "",
+        "text": "<ul> <li>Classes led by professional therapists and specially trained fitness instructors</li> <li>Appropriate for all ability levels</li> <li>FREE to all participants—funded through donations, grants, and sponsorships</li> </ul>",
+        "image": {
+          "src": "/wp-content/uploads/2023/08/20220901_105855-1000.jpg",
+          "alt": ""
+        },
+        "side": "left",
+        "ratio": "wide",
+        "background": "accent",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b529",
+          "type": "button",
+          "settings": {
+            "label": "Learn More",
+            "href": "/exercise/",
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s532",
+      "type": "image-text",
+      "settings": {
+        "title": "Education",
+        "eyebrow": "",
+        "text": "<ul> <li>PD Education Hour – Live presentations and discussions on select topics pertaining to PD</li> <li>Resource Library</li> </ul>",
+        "image": {
+          "src": "/wp-content/uploads/2023/09/Ernie-education-1024x577.png",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b531",
+          "type": "button",
+          "settings": {
+            "label": "Learn More",
+            "href": "/education0/education/pd-education-hour/",
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s534",
+      "type": "image-text",
+      "settings": {
+        "title": "Peer Support",
+        "eyebrow": "",
+        "text": "<ul> <li>Camaraderie among all participants, fostering the spirit of mutual help when needed.</li> <li>Organized social events for participants, families, and their care partners</li> <li>Input from community experts in PD such as doctors and therapists to advise on specific needs of participants</li> </ul>",
+        "image": {
+          "src": "/wp-content/uploads/2023/03/DSC00569-1200.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "wide",
+        "background": "inverse",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b533",
+          "type": "button",
+          "settings": {
+            "label": "Learn More",
+            "href": "/peer-support0/peer-support/",
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s536",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "center",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b535",
+          "type": "quote",
+          "settings": {
+            "text": "“I attend your classes and I love them. Thank you for this Parkinson’s exercise program to help us.”",
+            "cite": "Anne S."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Tai Chi for Parkinson’s",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s452",
+      "type": "page-header",
+      "settings": {
+        "title": "Tai Chi for Parkinson's",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s453",
+      "type": "image-text",
+      "settings": {
+        "title": "Tai Chi with Jane",
+        "eyebrow": "",
+        "text": "<p><strong>Live classes Fridays, 2:00 p.m. - 3:00 p.m. </strong></p> <p><strong>In person: </strong></p> <h2>Tai Chi w/Jane</h2> <p>Fridays, 2:00 - 3:00 p.m.</p> <p>Laguna Niguel Family YMCA<br> 29831 Crown Valley Pkwy.<br> Laguna Niguel, CA 92677</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p> <hr/> <p><strong>Online:</strong><br> <a href=\"https://us02web.zoom.us/j/486737666?pwd=bmRtSUtTZXFuN0ZzKzNFZDEvSVd3UT09\">Click to stream live on Zoom</a> </p> <hr/> <p><a href=\"/exercise/recorded-classes/\">See all our Recorded Classes</a> and work out whenever it's convenient.</p>",
+        "image": {
+          "src": "/wp-content/uploads/2023/09/IMG_7149-1000.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "square",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s455",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "center",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b454",
+          "type": "quote",
+          "settings": {
+            "text": "\"I love doing Tai Chi with Jane on Zoom. Keep up the good work at PEP4U.\"",
+            "cite": "Patricia E."
+          }
+        }
+      ]
+    }
+  ]
+}

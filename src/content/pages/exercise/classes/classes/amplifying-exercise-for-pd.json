@@ -1,0 +1,62 @@
+{
+  "title": "Amplifying Exercise for PD",
+  "description": "",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s61",
+      "type": "page-header",
+      "settings": {
+        "title": "Amplifying Exercise for Parkinson's Disease",
+        "eyebrow": "",
+        "intro": "",
+        "align": "left",
+        "background": "muted",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s62",
+      "type": "image-text",
+      "settings": {
+        "title": "Amplifying Exercise for PD Schedule",
+        "eyebrow": "",
+        "text": "<p><strong>Live classes Tuesdays, 10:45 - 11:45 p.m.</strong></p> <p><strong>In person: </strong></p> <p>\"The Garage\" in Esencia<br> 1 Salubre St.<br> Rancho Mission Viejo 92694</p> <hr/> <p><a href=\"/exercise/class-calendar/\">Check our Schedule of Classes for dates &amp; times of upcoming classes.</a></p><p>The class is designed to address the challenges of living with PD, and amplify the benefits and hope offered through exercise and group interaction.</p> <p>Focuses on:</p> <ul> <li>Mobility</li> <li>Posture</li> <li>Flexibility</li> <li>and more...</li> </ul>",
+        "image": {
+          "src": "/wp-content/uploads/2025/01/20140711_195257398_cropped-819x1024.jpg",
+          "alt": ""
+        },
+        "side": "right",
+        "ratio": "tall",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "s64",
+      "type": "content",
+      "settings": {
+        "width": "narrow",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b63",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Residents and Guests of Rancho Mission Viejo only</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    }
+  ]
+}
