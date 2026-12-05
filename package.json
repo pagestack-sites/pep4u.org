@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "14.4.6",
-    "@pirateandfox/pagestack": "0.1.0-beta.24",
+    "@pirateandfox/pagestack": "0.1.0-beta.25",
     "@pirateandfox/pagestack-comments": "github:pirateandfox/pagestack-comments",
     "astro": "^7.4.7",
     "wrangler": "4.158.0"
