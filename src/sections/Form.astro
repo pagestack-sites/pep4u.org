@@ -1,6 +1,7 @@
 ---
-// A form whose fields are edited in the editor. Posts to /api/form (src/lib/form-server.ts):
-// on the live site that emails and/or calls a webhook; in dev and the editor it only prints.
+// A form whose fields are edited in the editor. Posts to /api/pagestack/form: PageStack saves it
+// to the editor's Inbox, then emails it if email is set up (Settings → Email). In dev it is saved
+// to the local inbox and never emailed.
 // Works without JavaScript (a plain post that lands on the thank-you page); with it, site.ts
 // sends it in place and shows the thank-you message.
 import type { Node, EditCtx } from '@pirateandfox/pagestack/runtime';
@@ -26,7 +27,7 @@ const turnstile = (site as any).turnstileSiteKey && !edit;
 <Sec node={node} edit={edit} class:list={['form-block', side && 'form-block--side']} width={side ? 'normal' : 'narrow'}>
   <SecHead s={s} edit={edit} />
   <div class="form__wrap">
-    <form class="form" action="/api/form" method="post" data-form novalidate={false}>
+    <form class="form" action="/api/pagestack/form" method="post" data-form novalidate={false}>
       <input type="hidden" name="_form" value={plainText(s.formName) || 'Contact form'} />
       <input type="hidden" name="_page" value={Astro.url.pathname} />
       <input type="hidden" name="_next" value={s.next || '/thanks/'} />

@@ -1,9 +1,9 @@
 # Rebuilds the live site every night, so past events drop off the lists and articles dated in the
-# future appear on their day. It calls a Cloudflare Pages deploy hook; nothing in the repo changes.
+# future appear on their day. It calls a Cloudflare deploy hook; nothing in the repo changes.
 #
 # Set up once (README: Nightly rebuild):
-#   1. Cloudflare → Workers & Pages → your site → Settings → Builds → Deploy hooks → Add
-#      (branch: the one your live site builds from). Copy the URL.
+#   1. Cloudflare → Workers & Pages → your site → Settings → Builds → Deploy Hooks: give it a name,
+#      choose the branch the live site builds from (main), Create, and copy the URL.
 #   2. GitHub → this repo → Settings → Secrets and variables → Actions → New repository secret
 #      named CF_DEPLOY_HOOK, with that URL.
 # Without the secret this does nothing and says so.
@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Call the Cloudflare Pages deploy hook
+      - name: Call the Cloudflare deploy hook
         env:
           HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
         run: |

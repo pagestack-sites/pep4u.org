@@ -8,7 +8,7 @@ const editor = process.env.EDITOR === "dev" || process.env.EDITOR === "1";
 const { default: pagestack } = editor ? await import("@pirateandfox/pagestack") : {};
 // The deployed editor (EDITOR=1 astro build) runs as a Cloudflare Worker (wrangler.editor.jsonc).
 const deployedEditor = process.env.EDITOR === "1";
-const { default: cloudflare } = deployedEditor && process.argv.includes("build") ? await import("@astrojs/cloudflare") : {};
+const { default: cloudflare } = deployedEditor ? await import("@astrojs/cloudflare") : {};
 
 /**
  * /blocks: every block in the library, one after another, with a labelled bar above each and a
@@ -20,9 +20,7 @@ function allBlocksPage() {
     hooks: {
       "astro:config:setup": ({ command, injectRoute }) => {
         if (command === "dev" || editor) {
-          injectRoute({ pattern: "/blocks", entrypoint: "./src/editor/AllBlocks.astro", prerender: false });
-          // Forms post here instead of the live send function: printed, never sent.
-          injectRoute({ pattern: "/api/form", entrypoint: "./src/editor/form-dev.ts", prerender: false });
+          injectRoute({ pattern: deployedEditor ? "/edit/blocks" : "/blocks", entrypoint: "./src/editor/AllBlocks.astro", prerender: false });
         }
       },
     },
@@ -30,9 +28,10 @@ function allBlocksPage() {
 }
 
 export default defineConfig({
+  session: false, // PageStack keeps no Astro sessions; without this the Cloudflare adapter adds a SESSION KV binding that preview builds can't provision
   site: "https://pep4u-org.pages.dev",
   output: "static",
-  ...(cloudflare ? { adapter: cloudflare({ prerenderEnvironment: "node", imageService: "passthrough", configPath: "wrangler.editor.jsonc" }) } : {}),
+  ...(cloudflare ? { adapter: cloudflare({ prerenderEnvironment: "node", imageService: "passthrough" }) } : {}),
   devToolbar: { enabled: false },
   trailingSlash: "ignore",
   integrations: [
@@ -49,10 +48,10 @@ export default defineConfig({
             auth: deployedEditor ? "passkey" : "none",
             storage: deployedEditor ? "github" : "local",
             clientIpHeader: "cf-connecting-ip",
-            github: { repo: "pagestack-sites/pep4u.org", branch: "develop", live: "main", stagingUrl: "https://develop.pep4u-org.pages.dev/" },
+            github: { repo: "pagestack-sites/pep4u.org", branch: "develop", live: "main" },
             // Articles and events open on their real page in the editor.
             previews: { articles: "./src/editor/previews/Article.astro", events: "./src/editor/previews/Event.astro" },
-            // List pages that show saved changes in a deployed editor without a redeploy.
+            // List pages that Browse shows with saved changes before they're published.
             liveRoutes: ["/", "/journal", "/events"],
           }),
         ]
