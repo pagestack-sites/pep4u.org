@@ -7,9 +7,9 @@
   "scripts": {
     "dev": "astro dev",
     "dev:editor": "EDITOR=dev astro dev",
-    "build:editor": "EDITOR=1 astro build",
-    "deploy:editor": "npm run build:editor && wrangler deploy --config dist/server/wrangler.json",
-    "build": "astro build",
+    "build": "EDITOR=1 astro build",
+    "build:static": "astro build",
+    "deploy": "wrangler deploy",
     "preview": "astro preview",
     "astro": "astro",
     "check:contrast": "node scripts/check-contrast.ts",
@@ -18,10 +18,10 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "14.4.6",
-    "@pirateandfox/pagestack": "0.1.0-beta.25",
+    "@pirateandfox/pagestack": "0.1.0-beta.30",
     "@pirateandfox/pagestack-comments": "github:pirateandfox/pagestack-comments",
     "astro": "^7.4.7",
-    "wrangler": "4.158.0"
+    "wrangler": "4.171.0"
   },
   "engines": {
     "node": ">=22.23.4"

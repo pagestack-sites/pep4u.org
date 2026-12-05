@@ -1,6 +1,7 @@
 // Turning a form block's fields into input names: "Wedding date" → wedding_date. Unique per form,
 // and never one of the names the form uses for itself.
-import { RESERVED } from './form-server';
+/** Names the form markup uses for itself; a field whose name would clash gets a suffix (see fieldName). */
+const RESERVED = ['form_name', 'page_url', 'submitted_at', 'website_url'];
 
 export function fieldNames(labels: string[]): string[] {
   const seen = new Set(RESERVED);

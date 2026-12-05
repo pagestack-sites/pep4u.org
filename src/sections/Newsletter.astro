@@ -20,7 +20,7 @@ const turnstile = (site as any).turnstileSiteKey && !edit;
       {s.text && <div class="lede rich" {...fieldAttrs(edit, 'text', 'richtext')} set:html={s.text} />}
     </div>
     <div class="newsletter__form">
-      <form class="form form--inline" action="/api/form" method="post" data-form>
+      <form class="form form--inline" action="/api/pagestack/form" method="post" data-form>
         <input type="hidden" name="_kind" value="newsletter" />
         <input type="hidden" name="_form" value="Newsletter" />
         <input type="hidden" name="_page" value={Astro.url.pathname} />
